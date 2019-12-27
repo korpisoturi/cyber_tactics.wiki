@@ -1,4 +1,4 @@
-# Objectives and operations
+# Objectives and Operations
 
 # Organization
 
