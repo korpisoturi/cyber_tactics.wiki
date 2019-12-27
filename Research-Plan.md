@@ -1,7 +1,12 @@
 # Purpose
 
 # Schedule
-
+| Time | Phase | Comment|
+|  :---:  | :---: | :---: |
+| 2020 | Phase 1| - |
+| 2021 | Phase 2| - |
+| 2021 | Phase 3| - |
+| 2022 | Phase 4| - |
 # Framework
 Ontology
 Research questions
