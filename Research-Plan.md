@@ -39,6 +39,9 @@ Methods
 Methods
 Tools
 
+# Contribution
+Answer to research questions contains three models.
+
 # Quality control
 
 # Reporting and dissemination
