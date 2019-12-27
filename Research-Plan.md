@@ -10,9 +10,12 @@ Cyber
 
 # Metodology
 Qualitative theory creating and theory testing
-Literature review and data analysis
-Analogy
-Case Studies
+
+Literature review and data analysis, coding to create initial models
+
+Analogy between conventional warfare and cyber warfare
+
+Case Studies about suspected cyber attacks
 
 # Phases
 ## 1) Modeling conventional models about 
@@ -30,8 +33,10 @@ Case Studies
 
 # Data collection and creation
 Data sources
+Methods
 
 # Data analysis
+Methods
 Tools
 
 # Quality control
