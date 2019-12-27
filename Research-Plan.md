@@ -1,16 +1,16 @@
-Purpose
+# Purpose
 
-Schedule
+# Schedule
 
-Framework
+# Framework
+Ontology
 Research questions
 Key Definitions
 Cyber
 
-Ontology
-
-
 Metodology
+Qualitative theory creating and theory testing
+Literature review and data analysis
 Analogy
 Case Studies
 
@@ -28,14 +28,13 @@ Phases
 5) Reporting
 
 
-Data collection and creation
+# Data collection and creation
+Data sources
 
-
-Data analysis
-
-Quality control
-
+# Data analysis
 Tools
 
-Reporting and dissemination
+# Quality control
+
+# Reporting and dissemination
 Reporting after each phase
