@@ -1,8 +1,6 @@
-# Special Operations Forces model
+# [Special Operations Forces Model](Special-Operations-Forces-model)
 
-# Attack model
-
-# Organization model
+# Attack Model
 
 # Tactics model
 
