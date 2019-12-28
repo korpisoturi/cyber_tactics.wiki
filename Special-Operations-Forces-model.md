@@ -1,4 +1,16 @@
-# Objectives and Operations
+
+
+# Objective & Charasteristics
+
+# Operations
+
+# Organization
+
+## Support
+
+# Personnel
+
+# Equipment
 
 
 |Topic | SOF features |
@@ -22,10 +34,3 @@ action, avoid open combat.|
 |Procedures| Highly automatized.|
 
 Table 1. The initial model about SOF features (12/2017). 
-
-# Organization
-
-# Personnel
-
-# Support
-
