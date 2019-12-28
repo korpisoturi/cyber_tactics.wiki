@@ -23,17 +23,25 @@ Analogy between conventional warfare and cyber warfare
 Case Studies about suspected cyber attacks
 
 # Phases
-## 1) Modeling conventional models about 
-* SOF
+## 1) Modeling concepts about 
+* Special Operation Forces (SOF)
 * Attack
 * Tactics
+* Cyber space
+The first task is to write short essays about each model with narrow literature review to get basic understanding about the research concepts. Then the initiative models were tested with three cyber attack case studies for evaluation and further development.  
+
+The second task Detailed planning for data collection and analysis. 
+
 ## 2) Defining cyber space as a battle ground
+Technological framework about cyberspace as a battle ground
+Define the key concepts: fire, maneuver and defense in cyber space
+
 ## 3) Embedding conventional models into cyber space
 * SOF
 * Attack
 * Tactics
 ## 4) Testing and improving cyber models with case studies
-## 5) Reporting
+## 5) Reporting the main result
 
 
 # Data collection and creation
@@ -48,6 +56,7 @@ Tools
 Answer to research questions contains three models.
 
 # Quality control
+Quality of data collection and data analysis
 
 # Reporting and dissemination
 Reporting after each phase
