@@ -16,7 +16,7 @@ Cyber
 # Metodology
 Qualitative theory creating and theory testing
 
-Literature review and data analysis, coding to create initial models
+Literature review and data analysis, coding to create initial models. Deep literature review about the topic is not possible as there is no public research about military cyber units.
 
 Analogy between conventional warfare and cyber warfare
 
