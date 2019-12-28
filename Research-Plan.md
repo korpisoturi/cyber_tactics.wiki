@@ -32,6 +32,9 @@ The first task is to write short essays about each model with narrow literature 
 
 The second task Detailed planning for data collection and analysis. 
 
+### SOF
+Data: Public special forces doctrines and manuals. Public information about special forces operations: Official documents and announcements, historic documents about operations as primary data sources and news as secondary data sources. 
+
 ## 2) Defining cyber space as a battle ground
 Technological framework about cyberspace as a battle ground
 Define the key concepts: fire, maneuver and defense in cyber space
