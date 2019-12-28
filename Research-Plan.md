@@ -22,6 +22,14 @@ Analogy between conventional warfare and cyber warfare
 
 Case Studies about suspected cyber attacks
 
+# Data collection and creation
+Data sources
+Methods
+
+# Data analysis
+Methods
+Tools
+
 # Phases
 ## 1) Modeling concepts about 
 * Special Operation Forces (SOF)
@@ -44,16 +52,17 @@ Define the key concepts: fire, maneuver and defense in cyber space
 * Attack
 * Tactics
 ## 4) Testing and improving cyber models with case studies
+Unit of analysis, defining the case: size, timeline, objective
+Criteria for choosing the cases
+- validity, military, cyber, SOF objective
+- reliability, primary data available, non political motivation about the reporting
+
+Unit of observation
+
 ## 5) Reporting the main result
 
 
-# Data collection and creation
-Data sources
-Methods
 
-# Data analysis
-Methods
-Tools
 
 # Contribution
 Answer to research questions contains three models.
