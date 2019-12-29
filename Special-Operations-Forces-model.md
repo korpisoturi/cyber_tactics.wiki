@@ -1,9 +1,20 @@
+29.12.2019
+Ylätason kategorioita ei välttämttä tarvita kovinkaan monta. Ensimmäisen kierroksen käsitteistö todettiin kattavaksi APT tapausten avulla ja seuraavan iteraation ja koodauksen tarkoitus on syventää analyysiä. 
+
+Ennen analyysin aloittamista käydään läpi ensimmäisen kierroksen tulokset ja muodostetaan niistä mallipohja seuraavalle kierrokselle. 
+
+Analyysin olisi hyvä edetä manuaaleista operaatioihin. Analyysin pohjalle mindmap ja siirrytään aineistolähteisestä analyysistä. Analyysin dokumentoinnissa käytetään luokkaa ja pelkistettyä ilmaisua esimerkiksi: **tehtävä** --> **sabotaasi** --> **sähköverkon laitteiden rikkominen**
 
 
-# Objective & Charasteristics
+
+# Objective & Characteristics
+- sabotaasi, murha, tiedustelu (SAS, SOE)
+- infrastruktuurin heikentäminen; sähkö, junakuljetukset (SOE)
 
 # Operations
-
+- operation phases are tailored for the operation (SAS)
+## tactics
+- tailored for the operation (SAS)
 # Organization
 
 ## Support
@@ -11,7 +22,8 @@
 # Personnel
 
 # Equipment
-
+- special catalogue (SOE)
+- tailored for the operation (SAS)
 
 |Topic | SOF features |
 |:---:|:---:|
