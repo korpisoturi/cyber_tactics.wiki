@@ -1,0 +1,1 @@
+Taktiikasta kehitetty malli puolestaan oli ristiriidassa yleistyvän Mitre Att&ck mallin kanssa, mutta sen muotoon olin kaikista eniten tyytyväinen. Se mahdollistaa jatkossa taktiikan käsitteistön erittelyn ja tunnistamisen sotilaallisen taktiikan näkökulmasta.  
