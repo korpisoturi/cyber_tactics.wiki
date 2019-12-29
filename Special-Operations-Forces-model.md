@@ -15,12 +15,17 @@ Analogiavaihe tulee seuraavalla kierroksella olla tarkemmin suunniteltu ja toteu
 - operation phases are tailored for the operation (SAS)
 ## tactics
 - tailored for the operation (SAS)
-# Organization
-
+# Organisation
+## Facilities
+## Operations
 ## Support
+### Procurment
+## R&D (olen or unser support?)
 
 # Personnel
-
+## Skills
+## Reqruiting
+## Training
 # Equipment
 - special catalogue (SOE)
 - tailored for the operation (SAS)
