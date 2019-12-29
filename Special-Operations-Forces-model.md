@@ -5,7 +5,7 @@ Ennen analyysin aloittamista käydään läpi ensimmäisen kierroksen tulokset j
 
 Analyysin olisi hyvä edetä manuaaleista operaatioihin. Analyysin pohjalle mindmap ja siirrytään aineistolähteisestä analyysistä. Analyysin dokumentoinnissa käytetään luokkaa ja pelkistettyä ilmaisua esimerkiksi: **tehtävä** --> **sabotaasi** --> **sähköverkon laitteiden rikkominen**
 
-
+Analogiavaihe tulee seuraavalla kierroksella olla tarkemmin suunniteltu ja toteutettu. 
 
 # Objective & Characteristics
 - sabotaasi, murha, tiedustelu (SAS, SOE)
