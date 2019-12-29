@@ -10,6 +10,10 @@ Analogiavaihe tulee seuraavalla kierroksella olla tarkemmin suunniteltu ja toteu
 # Objective & Characteristics
 - sabotaasi, murha, tiedustelu (SAS, SOE)
 - infrastruktuurin heikentäminen; sähkö, junakuljetukset (SOE)
+## Threats and failures
+- bureaucracy (SAS)
+- lack of information (SAS)
+- countermeasures (SAS)
 
 # Operations
 - operation phases are tailored for the operation (SAS)
