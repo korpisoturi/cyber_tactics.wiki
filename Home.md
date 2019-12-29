@@ -2,11 +2,11 @@
 # Memos
 ## [Special Operations Forces Model](Special-Operations-Forces-model)
 
-## [Attack Model](Attac-model)
+## [Attack Model](Attack-model)
 
-## Tactics Model
+## [Tactics Model](Tactics-model)
 
-## Cyber Space
+## [Cyber Space](Cyber-Space)
 
 ## CASE 
 
