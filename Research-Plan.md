@@ -1,12 +1,15 @@
 # Purpose
 
 # Schedule
-| Time | Phase | Comment|
+| Time | Tasks | Comment|
 |  :---:  | :---: | :---: |
-| 2020 | Phase 1| - |
-| 2021 | Phase 2| - |
-| 2021 | Phase 3| - |
-| 2022 | Phase 4| - |
+| Spring, 2020 | Studies, Research plan, SOF 2.0| - |
+| Autumn, 2020 | Studies, Memos, Attack 2.0 | - |
+| Spring, 2021 | Studies, Cyber Space 2.0, Tactics 2.0 | - |
+| Autumn, 2021 | Studies, CASE 1 | - |
+| Spring, 2022 | CASE 2 & 3 | - |
+| Autumn, 2022 | Reporting, Defence| - |
+
 # Framework
 Ontology
 Research questions
