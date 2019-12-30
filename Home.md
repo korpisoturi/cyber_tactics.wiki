@@ -1,4 +1,7 @@
-# [Research Plan](Research-Plan)
+# Planning
+[Research Plan](Research-Plan)
+[Supporting Tools](Supporting-Tools)
+[Personal Skills](Personal-Skills)
 # Memos
 * [Special Operations Forces Model](Special-Operations-Forces-model)
 * [Attack Model](Attack-model)
