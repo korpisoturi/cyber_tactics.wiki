@@ -15,3 +15,14 @@ Olio (tietoliikennepaketti, prosessi, tiedosto)
 Verkko (ISO/OSI)
 Prosessorointi
 Tietovarasto
+
+# SOF to CSOF
+
+
+# Attack to Cyber Attack
+- Cyber Kill Chain
+- Unified Kill Chain
+- APT life cycle
+
+# Tactics to Cyber Tactics
+Mittre Att&ack Framework for TTP
