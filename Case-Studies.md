@@ -1,6 +1,6 @@
 Oleellista on tapauksen subjekti ja objektin määrittely, mikä alkaa olla aika selkeää.
 - Objekti on kyberhyökkäys
-- Subjekti on havaittu APT kyberhyökkäys
+- Subjekti on havaittu APT kyberhyökkäys, ei APT ryhmä. Näin ollen APT1 ryhmää ei jatkossa voida pitää tutkimuksen kannalta oleellisen CASEna. 
 
 Tapausten valinnan kriteeristö
 Vastaavuus
