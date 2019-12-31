@@ -2,19 +2,20 @@ Tavoite on mallintaa kyberavaruus taistelukentän näkökulmasta.
 
 
 # Taistelukentän elementit
-Tuli
-Liike
-Suoja
+* Tuli
+* Liike
+* Suoja
 
 # Maalit
-Systeemi
-Komponentti
-Olio (tietoliikennepaketti, prosessi, tiedosto)
+* Systeemi
+* Komponentti
+* Olio (tietoliikennepaketti, prosessi, tiedosto)
+* Kyberaseet ovat teknisesti erittäin maalisidonnaisia. Esimerkiksi Metasploitin exploitit. 
 
 # Rakenne 
-Verkko (ISO/OSI)
-Prosessorointi
-Tietovarasto
+* Verkko (ISO/OSI)
+* Prosessorointi
+* Tietovarasto
 
 # SOF to CSOF
 
