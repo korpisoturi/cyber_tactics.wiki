@@ -64,6 +64,8 @@ Criteria for choosing the cases
 
 Unit of observation
 
+Comparison between the cases.
+
 ## 5) Reporting the main result
 
 
