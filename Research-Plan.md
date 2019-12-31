@@ -1,5 +1,7 @@
 # Purpose
 
+Even that cases under study have occurred in close history, the phenomenon under research exist in the future, while tactics are eternal. 
+
 # Schedule
 | Time | Tasks | Comment|
 |  :---:  | :---: | :---: |
