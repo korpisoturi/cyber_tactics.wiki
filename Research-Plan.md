@@ -64,7 +64,7 @@ Criteria for choosing the cases
 
 Unit of observation
 
-Comparison between the cases.
+Comparison between the cases, remembering the special features of each case.
 
 ## 5) Reporting the main result
 
