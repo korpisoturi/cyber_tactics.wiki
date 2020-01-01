@@ -7,3 +7,6 @@ Alustava taktinen jako vaikuttaa mielekkäältä. Taktiset käsitteet voidaan ja
 2) Alitavoitteeksi. Tämä tarkoittaa, että taktiikasta tulee tavoite itsessään. Esimerkiksi aloite on tavoite, joka on pyrittävä säilyttämään, koska se mahdollistaa taistelusuunnitelman toteuttamisen ja tätä kautta edistää varsinaisen tavoitteen saavuttamista.
 
 3) Johtamisprosessin vaiheiksi. Tämä tarkoittaa, että esimerkiksi tiedustelu, päätöksenteko, organisointi ja maalittaminen ovat osa komentajan suunnitelman toimeenpanoa. 
+
+Time & Space
+Time - Middway
