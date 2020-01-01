@@ -2,9 +2,9 @@ Tavoite on mallintaa kyberavaruus taistelukentän näkökulmasta.
 
 
 # Taistelukentän elementit
-* Tuli
-* Liike
-* Suoja
+* Tuli - vaikuttamisen suorituskyky. Ilmeneekö taistelun elementit ilman toimijaa?
+* Liike - 
+* Suoja -
 
 # Maalit
 * Systeemi
