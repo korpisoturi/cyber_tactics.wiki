@@ -25,7 +25,7 @@ Analogiavaihe tulee seuraavalla kierroksella olla tarkemmin suunniteltu ja toteu
 ## Operations
 ## Support
 ### Procurment
-## R&D (olen or unser support?)
+## R&D (own branch or support?)
 
 # Personnel
 ## Skills
