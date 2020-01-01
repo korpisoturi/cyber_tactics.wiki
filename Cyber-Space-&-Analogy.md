@@ -2,10 +2,10 @@ Tavoite on mallintaa kyberavaruus taistelukentän näkökulmasta.
 
 
 # Taistelukentän elementit
-* Tuli - vaikuttamisen suorituskyky. Ilmeneekö taistelun elementit ilman toimijaa?
+* Tuli (firepower) - vaikuttamisen suorituskyky. Ilmeneekö taistelun elementit ilman toimijaa?
 - välitön vaikutus, viivästetty vaikutus (vertaa kranaatti - ajastettu räjähde - miina)
-* Liike - 
-* Suoja -
+* Liike (maneuver)- 
+* Suoja (protection) -
 
 # Maalit
 * Systeemi
