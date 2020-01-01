@@ -8,6 +8,7 @@ Analyysin olisi hyvä edetä manuaaleista operaatioihin. Analyysin pohjalle mind
 Analogiavaihe tulee seuraavalla kierroksella olla tarkemmin suunniteltu ja toteutettu. 
 
 # Objective & Characteristics
+- espionage, sabotage, information operations
 - sabotaasi, murha, tiedustelu (SAS, SOE)
 - infrastruktuurin heikentäminen; sähkö, junakuljetukset (SOE)
 ## Threats and failures
