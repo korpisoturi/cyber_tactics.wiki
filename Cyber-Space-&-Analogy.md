@@ -4,19 +4,26 @@ Tavoite on mallintaa kyberavaruus taistelukentän näkökulmasta.
 # Taistelukentän elementit
 * Tuli (firepower) - vaikuttamisen suorituskyky. Ilmeneekö taistelun elementit ilman toimijaa?
 - välitön vaikutus, viivästetty vaikutus (vertaa kranaatti - ajastettu räjähde - miina)
-* Liike (maneuver)- 
-* Suoja (protection) -
+executing commands, processing, adding, deleting, reading or changing information
+* Liike (maneuver), processing at another site
+* Suoja (protection) - prevent processing, reading, writing
 
 # Maalit
 * Systeemi
 * Komponentti
 * Olio (tietoliikennepaketti, prosessi, tiedosto)
+* Information as a target (C I A)
+
 * Kyberaseet ovat teknisesti erittäin maalisidonnaisia. Esimerkiksi Metasploitin exploitit. 
 
 # Rakenne 
 * Verkko (ISO/OSI)
 * Prosessorointi
 * Tietovarasto
+* Editing the battle ground:
+- Protection, hardening vs. removing anti-virus
+- Maneuver, network isolation vs. passing firewalls
+- Firing, reduce privileges vs. gain privileges 
 
 # SOF to CSOF
 
