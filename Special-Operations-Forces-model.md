@@ -1,39 +1,49 @@
 29.12.2019
-Ylätason kategorioita ei välttämttä tarvita kovinkaan monta. Ensimmäisen kierroksen käsitteistö todettiin kattavaksi APT tapausten avulla ja seuraavan iteraation ja koodauksen tarkoitus on syventää analyysiä. 
+Ylätason kategorioita ei välttämättä tarvita kovinkaan monta. Tärkeää on miettiä, mikä on oleellista tutkimuskysysten valossa. Millainen on SOF organisaatio, kun tavoite on tuottaa tietoa suojaajalle. Ensimmäisen kierroksen käsitteistö todettiin kattavaksi APT tapausten avulla ja seuraavan iteraation ja koodauksen tarkoitus on syventää analyysiä. 
 
-Ennen analyysin aloittamista käydään läpi ensimmäisen kierroksen tulokset ja muodostetaan niistä mallipohja seuraavalle kierrokselle. 
+29.12.2019
+Ennen analyysin aloittamista käydään läpi ensimmäisen kierroksen tulokset ja muodostetaan niistä mallipohja seuraavalle kierrokselle. (tehty)
 
-Analyysin olisi hyvä edetä manuaaleista operaatioihin. Analyysin pohjalle mindmap ja siirrytään aineistolähteisestä analyysistä. Analyysin dokumentoinnissa käytetään luokkaa ja pelkistettyä ilmaisua esimerkiksi: **tehtävä** --> **sabotaasi** --> **sähköverkon laitteiden rikkominen**
+29.12.2019
+Analyysin olisi hyvä edetä manuaaleista operaatioihin. Analyysin pohjalle laaditaan mindmap ja siirrytään kohti aineistolähteisestä analyysistä. Analyysin dokumentoinnissa käytetään luokkaa ja pelkistettyä ilmaisua esimerkiksi: **käyttötapaus** --> **sabotaasi** --> **sähköverkon laitteiden rikkominen**
 
-Analogiavaihe tulee seuraavalla kierroksella olla tarkemmin suunniteltu ja toteutettu. 
+3.1.2020
+Analogiavaihe tulee seuraavalla kierroksella olla tarkemmin suunniteltu ja toteutettu. Se edellyttää, että ko. kappaleen kirjoittamista priorisoidaan. Operaatiot sisällytetään hyökkäyslukuun, mikä oli alkuperäinen suunnitelma.
 
-# Objective & Characteristics
-- espionage, sabotage, information operations
-- sabotaasi, murha, tiedustelu (SAS, SOE)
-- infrastruktuurin heikentäminen; sähkö, junakuljetukset (SOE)
-## Threats and failures
-- bureaucracy (SAS)
-- lack of information (SAS)
-- countermeasures (SAS)
+3.1.2020
+Generally is an opposite for general-purpose forces. Avoids open combat. Differ with personnel, training, equipment, TTP, unit size.
 
-# Operations
-- operation phases are tailored for the operation (SAS)
-## tactics
-- tailored for the operation (SAS)
-# Organisation
-## Facilities
-## Operations
-## Support
-### Procurment
-## R&D (own branch or support?)
+|Category|Description|Example|
+|:---:|:---:|:---:|
+|**Use**| |
+| |espionage|SOE|
+| |sabotage|murder, explosions, harassment (SAS, SOE)|
+| |information operations|propaganda|
+| |resque| |
+|**Target**| |
+| |critical infrastructure|electricity network, train logistics (SOE)|
+| |military units|aeroplanes (SAS)|
+|**Threats**| |
+| |bureaucracy|(SAS)|
+| |lack of information|(SAS)|
+| |countermeasures|(SAS)|
+|**Organisation**| |
+| |Command| |
+| |Operations| |
+| |Support|procurement catalog (SOE)|
+| |R&D| |
+|**Personnel**| |
+| |Skills| |
+|**Equipment**|tailored for the operation (SAS) |
+|**Tactics**|tailored for the operation (SAS)| |
+| |Fast (time)| |
+| |Surprise| |
+| |Stealth| |
+| |Deception|more important on non military operations|
 
-# Personnel
-## Skills
-## Reqruiting
-## Training
-# Equipment
-- special catalogue (SOE)
-- tailored for the operation (SAS)
+Table 1. Raw update (3.1.2020)
+
+29.12.2019
 
 |Topic | SOF features |
 |:---:|:---:|
@@ -55,4 +65,4 @@ action, avoid open combat.|
 |Techniques| Chosen and even developed for the certain operation.|
 |Procedures| Highly automatized.|
 
-Table 1. The initial model about SOF features (12/2017). 
+Table 2. The initial model about SOF features (12/2017). 
