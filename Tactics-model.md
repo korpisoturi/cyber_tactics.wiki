@@ -8,5 +8,7 @@ Alustava taktinen jako vaikuttaa mielekkäältä. Taktiset käsitteet voidaan ja
 
 3) Johtamisprosessin vaiheiksi. Tämä tarkoittaa, että esimerkiksi tiedustelu, päätöksenteko, organisointi ja maalittaminen ovat osa komentajan suunnitelman toimeenpanoa. 
 
+Luku on myös käsiteanalyysiä taktiikasta.
+
 Time & Space
 Time - Middway
