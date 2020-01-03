@@ -53,6 +53,13 @@ Inductive and abductive reasoning.
 # Data collection and creation
 Data sources. On Finnish tactics research and manuals. Supported with available US armed forces doctrines and Federation of American Scientists (FAS) material.
 
+Triangulation with sources:
+- manuals
+- research
+- books
+- news
+- documents
+
 On case studies, all available material. 
 
 Methods
