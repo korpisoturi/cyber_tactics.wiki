@@ -12,11 +12,17 @@ Even that cases under study have occurred in close history, the phenomenon under
 | Spring, 2022 | CASE 2 & 3 | - |
 | Autumn, 2022 | Reporting, Defence | - |
 
-# Framework
+# Research philosophy
+
+epistemology
+
 Ontology
+
+# Framework
 Research questions
 Key Definitions
 Cyber
+Exclusions
 
 # Metodology
 Qualitative theory creating and theory testing
@@ -28,11 +34,16 @@ Analogy between conventional warfare and cyber warfare
 Case Studies about suspected cyber attacks
 
 # Data collection and creation
-Data sources
+Data sources. On Finnish tactics research and manuals. Supported with available US armed forces doctrines and Federation of American Scientists (FAS) material.
+
+On case studies, all available material. 
+
 Methods
 
 # Data analysis
 Methods
+Content analysis and coding.
+Analogy
 Tools
 
 # Phases
@@ -67,7 +78,7 @@ Unit of observation
 Comparison between the cases, remembering the special features of each case.
 
 ## 5) Reporting the main result
-
+- book or articles? Possibilities?
 
 
 
