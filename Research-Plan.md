@@ -66,7 +66,7 @@ Methods
 
 # Data analysis
 Methods
-Content analysis and coding.
+Content analysis and coding. Aineistolähtöinen, teorialähtöinen.
 Analogy
 Tools
 
