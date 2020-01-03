@@ -1,4 +1,8 @@
 # Purpose
+Know your enemy. To be able to build and exercise cyber defence, defender has to know how the attacker behaves. 
+- organization
+- attack
+- tactics
 
 Even that cases under study have occurred in close history, the phenomenon under research exist in the future, while tactics are eternal. 
 
@@ -13,16 +17,25 @@ Even that cases under study have occurred in close history, the phenomenon under
 | Autumn, 2022 | Reporting, Defence | - |
 
 # Research philosophy
+## Philosophical approach
+It is hard to establish the philosophical approach of the study as it seems to have features from phenomenology and hermeneutics. It can be seen as phenomenology as the objective is to understand the cyber attack and to research it' characteristics and features. It can be seen as hermeneutics as there is some knowledge available about cyber attacks and the research questions are clear.
 
-epistemology
+##Epistemology
 
-Ontology
+##Ontology
 
 # Framework
-Research questions
-Key Definitions
-Cyber
-Exclusions
+##Research questions
+##Key Definitions
+### Tactics
+Tactics is a multidimensional concept, which has different meanings depending on the user and usage. Pasi Kesseli (in Huttunen & Metteri, 13-14) presents two definitions used in Finnish tactics research, where tactics is defined to slightly differently:
+- Tactics is planning, preparing, executing and leading a battle. 
+- Tactics is optimal planning, adapting and usage of the given resources to achieve desired objectives in battle. Tactics requires knowledge about the means and skills to implement them in practice.
+
+Commonly spread concept tactics, techniques and procedures (TTP) is commonly used without clear definition. In Mittre Att&ck ... tactics are defined ...
+
+###Cyber
+##Exclusions
 
 # Metodology
 Qualitative theory creating and theory testing
@@ -90,3 +103,6 @@ Quality of data collection and data analysis
 
 # Reporting and dissemination
 Reporting after each phase
+
+# References
+Huttunen M. & Metteri J. 2008. Ajatuksia operaatiotaidon ja taktiikan laadullisesta tutkimuksesta. Taktiikan laitos, Julkaisusarja 2 Nro 1/2008. ISBN 978-951-25-1925-5.
