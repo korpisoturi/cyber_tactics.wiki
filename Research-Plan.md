@@ -4,6 +4,8 @@ Know your enemy. To be able to build and exercise cyber defence, defender has to
 - attack
 - tactics
 
+Research is both theory creating and theory testing research. It produces models about cyber attack with literature review, content analysis and analogy and then tests and improves these models with case studies.
+
 Even that cases under study have occurred in close history, the phenomenon under research exist in the future, while tactics are eternal. 
 
 # Schedule
@@ -45,6 +47,8 @@ Literature review and data analysis, coding to create initial models. Deep liter
 Analogy between conventional warfare and cyber warfare
 
 Case Studies about suspected cyber attacks
+
+Inductive and abductive reasoning. 
 
 # Data collection and creation
 Data sources. On Finnish tactics research and manuals. Supported with available US armed forces doctrines and Federation of American Scientists (FAS) material.
