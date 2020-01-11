@@ -35,3 +35,9 @@ executing commands, processing, adding, deleting, reading or changing informatio
 
 # Tactics to Cyber Tactics
 Mittre Att&ack Framework for TTP
+
+# Analogy
+Analogy has been used in other cyber warfare study (Craig & Valeriano, 142).
+
+
+Craig A. & Valeriano B. 2016. Conceptualising Cyber Arms Races. In 2016 8th International Conference on Cyber Conflict.
