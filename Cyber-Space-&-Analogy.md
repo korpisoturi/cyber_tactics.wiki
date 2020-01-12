@@ -13,6 +13,7 @@ executing commands, processing, adding, deleting, reading or changing informatio
 * Komponentti
 * Olio (tietoliikennepaketti, prosessi, tiedosto)
 * Relationships between entities: process, file, packet
+* Attributes of the entities: static, dynamic
 * Information as a target (C I A)
 
 * Kyberaseet ovat teknisesti erittäin maalisidonnaisia. Esimerkiksi Metasploitin exploitit. 
