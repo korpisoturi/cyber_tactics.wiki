@@ -27,6 +27,9 @@ executing commands, processing, adding, deleting, reading or changing informatio
 - Maneuver, network isolation vs. passing firewalls
 - Firing, reduce privileges vs. gain privileges 
 
+# Cyber map
+As a map is an abstract presentation about battle ground, containing needed information, there should be a cyber map, which is an abstract presentation about cyber battle ground, containing needed information.
+
 # SOF to CSOF
 
 
