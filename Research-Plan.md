@@ -1,10 +1,10 @@
 # Purpose
-Know your enemy. To be able to build and exercise cyber defence, defender has to know how the attacker behaves. 
+Know your enemy. To be able to build and exercise cyber defence, defender has to know how the attacker behaves.  
 - organization
 - attack
 - tactics
 
-Research is both theory creating and theory testing research. It produces models about cyber attack with literature review, content analysis and analogy and then tests and improves these models with case studies.
+Research is both theory creating and theory testing research. The research objective is to produce models about cyber attack with literature review, content analysis and analogy and then test and improve the models with case studies.
 
 Even that cases under study have occurred in close history, the phenomenon under research exist in the future, while tactics are eternal. 
 
