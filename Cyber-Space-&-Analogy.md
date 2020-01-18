@@ -8,10 +8,10 @@ executing commands, processing, adding, deleting, reading or changing informatio
 * Liike (maneuver), processing at another site
 * Suoja (protection) - prevent processing, reading, writing
 
-# Maalit
-* Systeemi
-* Komponentti
-* Olio (tietoliikennepaketti, prosessi, tiedosto)
+# Maalit ja maalitasot
+* Maalisysteemi
+* Maalikomponentti
+* Maaliolio (tietoliikennepaketti, prosessi, tiedosto)
 * Relationships between entities: process, file, packet
 * Attributes of the entities: static, dynamic
 * Information as a target (C I A)
