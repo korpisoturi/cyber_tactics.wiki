@@ -1,3 +1,8 @@
+18.1.2020 
+Mallintamisen tavoite ja menetelmät tulee määrittää. Tässä tapauksessa mallintamiseen soveltuvat normaalit organisaatiomallit eli topologinen malli. Harkittavaksi tulee vielä riippuvuussuhteiden mallintaminen. Tämä tulee erityisesti kyseeseen mahdollisten organisaatioon kuuluvien tukiosien osalta, kuten esimerkiksi puolisotilaallisille ryhmille ulkoistetut tehtävät. Lisäksi mallit tarvitsevat tuekseen sanallista kuvausta ja esimerkkejä. 
+
+Mallintamisen tavoite on tuottaa suojaajalle tietoa suojaamisen suorituskyvyn rakentamisesta. 
+
 29.12.2019
 Ylätason kategorioita ei välttämättä tarvita kovinkaan monta. Tärkeää on miettiä, mikä on oleellista tutkimuskysysten valossa. Millainen on SOF organisaatio, kun tavoite on tuottaa tietoa suojaajalle. Ensimmäisen kierroksen käsitteistö todettiin kattavaksi APT tapausten avulla ja seuraavan iteraation ja koodauksen tarkoitus on syventää analyysiä. 
 
