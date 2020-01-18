@@ -22,13 +22,13 @@ Even that cases under study have occurred in close history, the phenomenon under
 ## Philosophical approach
 It is hard to establish the philosophical approach of the study as it seems to have features from phenomenology and hermeneutics. It can be seen as phenomenology as the objective is to understand the cyber attack and to research it' characteristics and features. It can be seen as hermeneutics as there is some knowledge available about cyber attacks and the research questions are clear.
 
-##Epistemology
+## Epistemology
 
-##Ontology
+## Ontology
 
 # Framework
-##Research questions
-##Key Definitions
+## Research questions
+## Key Definitions
 ### Tactics
 Tactics is a multidimensional concept, which has different meanings depending on the user and usage. Pasi Kesseli (in Huttunen & Metteri, 13-14) presents two definitions used in Finnish tactics research, where tactics is defined to slightly differently:
 - Tactics is planning, preparing, executing and leading a battle. 
@@ -36,8 +36,8 @@ Tactics is a multidimensional concept, which has different meanings depending on
 
 Commonly spread concept tactics, techniques and procedures (TTP) is commonly used without clear definition. In Mittre Att&ck ... tactics are defined ...
 
-###Cyber
-##Exclusions
+### Cyber
+## Exclusions
 
 # Metodology
 Qualitative theory creating and theory testing
