@@ -13,7 +13,8 @@ Time & Space
 Time - Middway
 
 1) Tactical means
-1.2.2020 game observation. There is a difference between deception and betrayal. Especially the betrayal was used against own coalition by thanos1995.
+1.2.2020 game observation, callofwar. There is a difference between deception and betrayal. Especially the betrayal was used against own coalition by thanos1995.
+1.2.2020 game observation callofwar. Moral seems to brake before forces, as players just quit.
 2) 
 
 3) 
