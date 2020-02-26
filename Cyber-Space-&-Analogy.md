@@ -8,6 +8,11 @@ executing commands, processing, adding, deleting, reading or changing informatio
 * Liike (maneuver), processing at another site
 * Suoja (protection) - prevent processing, reading, writing
 
+26.2.2020
+Voisiko liike olla myös ympäristön ominaisuuksien vaihtamista, jollon paikallaan pysyessään hyökkääjä onkin siirtynyt uuteen maastoon.
+- tässä ei pidä sotkea ympäristön koventamista liikkeeseen, joka on lähempänä linnoittamisen käsitettä. 
+- mutta jos hyökkääjän hallussa oleva päätelaite reititetään eri verkkkosegmenttiin, on hyökkääjä käytännössä siirtynyt uuteen paikkaan.
+
 # Maalit ja maalitasot
 * Maalisysteemi
 * Maalikomponentti
