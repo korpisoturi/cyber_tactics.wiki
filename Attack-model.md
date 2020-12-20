@@ -1,3 +1,20 @@
+20.12.2020
+Kyberhyökkäyksen iteroivat vaiheet:
+* Tunkeuma kohteeseen
+** Tiedustelu
+** Jalansija, RCE
+** Persistenssi
+** Privesc
+* Lateraali liikkuminen kohteeseen (toistuu tarvittaessa)
+** Tiedustelu
+** Jalansija, RCE
+** Persistenssi
+* Vaikuttaminen
+* Vetäytyminen
+** Jälkien poistaminen
+** Väärien jälkien jättäminen
+** Mahdollinen persistenssi tulevaisuuden operaatioita varten
+
 18.1.2020
 Hyökkäysmallin tavoite on kuvata riittävän tarkasti kyberhyökkäystä. Mallin rakentamisessa tulee laatio pohjalle operaatiomalli.
 
