@@ -1,3 +1,6 @@
+20.12.2020
+Valittu kehitetty SOF rakenne artikkelin pohjarakenteeksi ja käynnistetty viimeinen vaihe. Kyberjoukot ovat erikoisjoukkoja, jotka tosin toimivat omassa domainissaan.
+
 18.1.2020 
 Mallintamisen tavoite ja menetelmät tulee määrittää. Tässä tapauksessa mallintamiseen soveltuvat normaalit organisaatiomallit eli topologinen malli. Harkittavaksi tulee vielä riippuvuussuhteiden mallintaminen. Tämä tulee erityisesti kyseeseen mahdollisten organisaatioon kuuluvien tukiosien osalta, kuten esimerkiksi puolisotilaallisille ryhmille ulkoistetut tehtävät. Lisäksi mallit tarvitsevat tuekseen sanallista kuvausta ja esimerkkejä. 
 
