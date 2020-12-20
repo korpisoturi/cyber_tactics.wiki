@@ -5,12 +5,12 @@ Kyberhyökkäyksen iteroivat vaiheet:
 * Jalansija, RCE
 * Persistenssi
 * Privesc
-1. Lateraali liikkuminen kohteeseen (toistuu tarvittaessa)
+2. Lateraali liikkuminen kohteeseen (toistuu tarvittaessa)
 * Tiedustelu
 * Jalansija, RCE
 * Persistenssi
-1. Vaikuttaminen
-1. Vetäytyminen
+3. Vaikuttaminen
+4. Vetäytyminen
 * Jälkien poistaminen
 * Väärien jälkien jättäminen
 * Mahdollinen persistenssi tulevaisuuden operaatioita varten
