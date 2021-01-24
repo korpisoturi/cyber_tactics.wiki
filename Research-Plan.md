@@ -1,22 +1,20 @@
 # Purpose
-Know your enemy. To be able to build and exercise cyber defence, defender has to know how the attacker behaves.  
+The objective of this research is simple - know your enemy. To be able to build, maintain and train cyber defence, defender has to know attacker's:
 - organization
 - attack
 - tactics
 
-Research is both theory creating and theory testing research. The research objective is to produce models about cyber attack with literature review, content analysis and analogy and then test and improve the models with case studies.
-
-Even that cases under study have occurred in close history, the phenomenon under research exist in the future, while tactics are eternal. 
+Research is both theory creating and theory testing research. The research objective is to produce models about cyber attack with literature review, content analysis and analogy and then test and improve the models with cyber attack case studies.
 
 # Schedule
 | Time | Tasks | Comment|
 |  :---:  | :---: | :---: |
-| Spring, 2020 | Studies, Research plan, SOF 2.0 | - |
-| Autumn, 2020 | Studies, Memos, Attack 2.0 | - |
-| Spring, 2021 | Studies, Cyber Space 2.0, Tactics 2.0 | - |
-| Autumn, 2021 | Studies, CASE 1 | - |
-| Spring, 2022 | CASE 2 & 3 | - |
-| Autumn, 2022 | Reporting, Defence | - |
+| Spring, 2021 | Studies, Research plan, SOF 2.0 | - |
+| Autumn, 2021 | Studies, Memos, Attack 2.0 | - |
+| Spring, 2022 | Studies, Cyber Space 2.0, Tactics 2.0 | - |
+| Autumn, 2022 | Studies, CASE 1 | - |
+| Spring, 2023 | CASE 2 & 3 | - |
+| Autumn, 2023 | Reporting, Defence | - |
 
 # Research philosophy
 ## Philosophical approach
@@ -25,6 +23,7 @@ It is hard to establish the philosophical approach of the study as it seems to h
 ## Epistemology
 
 ## Ontology
+Cyber tactics are research with technical cyber attack reviews. Technical implementations are seen as tactical expressions. 
 
 # Framework
 ## Research questions
@@ -34,14 +33,17 @@ Tactics is a multidimensional concept, which has different meanings depending on
 - Tactics is planning, preparing, executing and leading a battle. 
 - Tactics is optimal planning, adapting and usage of the given resources to achieve desired objectives in battle. Tactics requires knowledge about the means and skills to implement them in practice.
 
-Commonly spread concept tactics, techniques and procedures (TTP) is commonly used without clear definition. In Mittre Att&ck ... tactics are defined ...
+Commonly used concept tactics, techniques and procedures (TTP) does not have a clear definition. 
+- Military use...
+- In Mittre Att&ck definition...
 
 ### Cyber
 ## Exclusions
 
 # Metodology
-Qualitative theory creating and theory testing
+Qualitative theory creating and theory testing.
 
+## Used methods 
 Literature review and data analysis, coding to create initial models. Deep literature review about the topic is not possible as there is no public research about military cyber units.
 
 Analogy between conventional warfare and cyber warfare
