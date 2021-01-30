@@ -4,8 +4,8 @@ Taktiikasta kehitetty malli puolestaan oli ristiriidassa yleistyvän Mitre Att&c
 Alustava taktinen jako vaikuttaa mielekkäältä. Taktiset käsitteet voidaan jakaa:
 
 1) Optimointimenetelmiksi. Tämä tarkoittaa, että kun jokin taktiikka yhdistetään tekniikkaan, suorituskyky paranee. Kun esimerkiksi ryhmän tulenkäyttöön yhdistetään yllätys, se parantaa kokonaistulen vaikuttavuutta. 
-2.A) Alitavoitteeksi. Tämä tarkoittaa, että taktiikasta tulee tavoite itsessään. Esimerkiksi aloite on tavoite, joka on pyrittävä säilyttämään, koska se mahdollistaa taistelusuunnitelman toteuttamisen ja tätä kautta edistää varsinaisen tavoitteen saavuttamista.
-2.B) Alitavoitteen riistäminen viholliselta - sotke vihollisen tilannekuva.
+2) A) Alitavoitteeksi. Tämä tarkoittaa, että taktiikasta tulee tavoite itsessään. Esimerkiksi aloite on tavoite, joka on pyrittävä säilyttämään, koska se mahdollistaa taistelusuunnitelman toteuttamisen ja tätä kautta edistää varsinaisen tavoitteen saavuttamista.
+2) B) Alitavoitteen riistäminen viholliselta - sotke vihollisen tilannekuva.
 3) Johtamisprosessin vaiheiksi. Tämä tarkoittaa, että esimerkiksi tiedustelu, päätöksenteko, organisointi ja maalittaminen ovat osa komentajan suunnitelman toimeenpanoa. 
 
 Luku on myös käsiteanalyysiä taktiikasta.
