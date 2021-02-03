@@ -1,17 +1,17 @@
 # Research
-- Case Study
-- Research methods
-- Taktiikan tutkimus 
-- Väitöstilaisuuksien seuraaminen
-- Opinnäytetöiden ohjaus
+- Case Study, hankittu opinnoilla
+- Research methods, hankittu opinnoilla
+- Taktiikan tutkimus, hankittu opinnoilla
+- Väitöstilaisuuksien seuraaminen, hankittu opinnoilla
+- Opinnäytetöiden ohjaus, hankittu töissä
 
 # Cyber
-- HTB
-- Challenges
-- Hackdays
-- Tekninen auditointi ja testaus
+- HTB, pro hacker
+- Challenges, ok
+- Hackdays ok
+- Tekninen auditointi ja testaus, hankittu töissä
 
 # Tactics
-- Huttunen
-- Kesseli
-- Hanska
+- Huttunen, ok
+- Kesseli, ok 
+- Hanska, ok
