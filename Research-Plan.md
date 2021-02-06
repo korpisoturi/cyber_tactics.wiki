@@ -9,9 +9,9 @@ Research is both theory creating and theory testing research. The research objec
 # Schedule
 | Time | Tasks | Comment|
 |  :---:  | :---: | :---: |
-| Spring, 2021 | Studies, Research plan, SOF 2.0 | - |
+| Spring, 2021 | Studies, Research plan, CSOF 2.0 | - |
 | Autumn, 2021 | Studies, Memos, Attack 2.0 | - |
-| Spring, 2022 | Studies, Cyber Space 2.0, Tactics 2.0 | - |
+| Spring, 2022 | Studies, Tactics 2.0 | - |
 | Autumn, 2022 | Studies, CASE 1 | - |
 | Spring, 2023 | CASE 2 & 3 | - |
 | Autumn, 2023 | Reporting, Defence | - |
@@ -23,7 +23,7 @@ It is hard to establish the philosophical approach of the study as it seems to h
 ## Epistemology
 
 ## Ontology
-Cyber tactics are research with technical cyber attack reviews. Technical implementations are seen as tactical expressions. 
+Cyber tactics are research with technical cyber attack reviews. The tactics are manifested in technical implementations.
 
 # Framework
 ## Research questions
