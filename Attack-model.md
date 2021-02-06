@@ -1,3 +1,12 @@
+6.2.2021 muokatut vaiheet
+Valmistautuminen
+Siirtyminen
+Tunkeuma
+Jalansija
+Eteneminen (privesc, lateraali)
+Vaikuttaminen
+Vetäytyminen
+
 3.2.2021
 Kyberjoukkkoja ei voida käyttää tavanomaisten joukkojen tapaan. Keskustelu ohjaajan kanssa.
 
