@@ -1,5 +1,5 @@
-6.2.2021
-Kyberjoukkkoja ei voida käyttää tavanomaisten joukkojen tapaan.
+3.2.2021
+Kyberjoukkkoja ei voida käyttää tavanomaisten joukkojen tapaan. Keskustelu ohjaajan kanssa.
 
 20.12.2020
 Kyberhyökkäyksen iteroivat vaiheet:
