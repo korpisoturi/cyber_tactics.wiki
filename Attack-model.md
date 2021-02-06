@@ -1,3 +1,6 @@
+6.2.2021
+Kyberjoukkkoja ei voida käyttää tavanomaisten joukkojen tapaan.
+
 20.12.2020
 Kyberhyökkäyksen iteroivat vaiheet:
 1. Tunkeuma kohteeseen
