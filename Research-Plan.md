@@ -1,5 +1,5 @@
 # Purpose
-The objective of this research is simple - know your enemy. To be able to build, maintain and train cyber defence, defender has to know attacker's:
+The objective of this research is simple - know your enemy. To be able to build, maintain and train cyber defence, defender has to know cyber attacker's:
 - organization
 - attack
 - tactics
@@ -27,6 +27,9 @@ Cyber tactics are research with technical cyber attack reviews. The tactics are 
 
 # Framework
 ## Research questions
+1) What is a possible structure of the military cyber unit?
+2) What is a possible cyber attack structure?
+3) What kind of tactics can be used in cyber warfare?
 ## Key Definitions
 ### Tactics
 Tactics is a multidimensional concept, which has different meanings depending on the user and usage. Pasi Kesseli (in Huttunen & Metteri, 13-14) presents two definitions used in Finnish tactics research, where tactics is defined to slightly differently:
