@@ -42,6 +42,7 @@ Commonly used concept tactics, techniques and procedures (TTP) does not have a c
 
 ### Cyber
 ## Exclusions
+Besides the interfaces to cyberspace, operations outside of the cyberspace is not examined. 
 
 # Metodology
 Qualitative theory creating and theory testing.
@@ -49,14 +50,24 @@ Qualitative theory creating and theory testing.
 ## Used methods 
 Literature review and data analysis, coding to create initial models. Deep literature review about the topic is not possible as there is no public research about military cyber units.
 
-Analogy between conventional warfare and cyber warfare
+Analogy between conventional warfare and cyber warfare.
 
-Case Studies about suspected cyber attacks
+Case Studies about suspected cyber attacks to evaluate and develop models.
 
 Inductive and abductive reasoning. 
 
 # Data collection and creation
-Data sources. On Finnish tactics research and manuals. Supported with available US armed forces doctrines and Federation of American Scientists (FAS) material.
+Data sources
+For the literature review: 
+Finnish tactics research and manuals. 
+Public English SOF manuals and research.  
+Public and available US armed forces doctrines and Federation of American Scientists (FAS) material. 
+Historical SOF documentation. 
+IEEE cyber warfare articles for literature review. 
+
+Case studies
+Related IEEE articles
+Technical threat reports as data.
 
 Triangulation with sources:
 - manuals
@@ -71,12 +82,12 @@ Methods
 
 # Data analysis
 Methods
-Content analysis and coding. Aineistolähtöinen, teorialähtöinen.
+Content analysis and coding. Starts with data-driven data-analysis and changes to theory-driven data-analysis.
 Analogy
 Tools
 
 # Phases
-## 1) Modeling concepts about 
+## Modeling concepts about 
 * Special Operation Forces (SOF)
 * Attack
 * Tactics
@@ -88,28 +99,22 @@ The second task Detailed planning for data collection and analysis.
 ### SOF
 Data: Public special forces doctrines and manuals. Public information about special forces operations: Official documents and announcements, historic documents about operations as primary data sources and news as secondary data sources. 
 
-## 2) Defining cyber space as a battle ground
-Technological framework about cyberspace as a battle ground
-Define the key concepts: fire, maneuver and defense in cyber space
-
-## 3) Embedding conventional models into cyber space
+## Embedding conventional models into cyber space
 * SOF
 * Attack
 * Tactics
-## 4) Testing and improving cyber models with case studies
+
+## Testing and improving cyber models with case studies
 Unit of analysis, defining the case: size, timeline, objective
 Criteria for choosing the cases
 - validity, military, cyber, SOF objective
 - reliability, primary data available, non political motivation about the reporting
 
 Unit of observation
-
 Comparison between the cases, remembering the special features of each case.
 
-## 5) Reporting the main result
-- book or articles? Possibilities?
-
-
+## Reporting the main result
+Book
 
 # Contribution
 Answer to research questions contains three models.
