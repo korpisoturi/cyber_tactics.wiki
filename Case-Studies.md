@@ -1,7 +1,12 @@
 # 7.2.2021 Tapauksia ja lähteitä
-## Stuxnet
 
-## Industroyer (crashoverride)
+## Stuxnet, sabotage
+
+## Industroyer (crashoverride), sabotage
+
+## Intelligence/Recon
+
+## Information operation
 
 
 # 7.2.2021 Tapauksen valinnassa tulee käyttää seuraavia kriteerejä
