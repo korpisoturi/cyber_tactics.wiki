@@ -1,12 +1,10 @@
-7.2.2021
-# Tapauksia ja lähteitä
+# 7.2.2021 Tapauksia ja lähteitä
 ## Stuxnet
 
 ## Industroyer (crashoverride)
 
 
-7.2.2021
-# Tapauksen valinnassa tulee käyttää seuraavia kriteerejä
+# 7.2.2021 Tapauksen valinnassa tulee käyttää seuraavia kriteerejä
 - epäilty sotilasyksikkö (ehdoton)
 - yksittäinen operaatio jolla erikoisjoukon käyttötapaus, vaikkakin pitkäkestoinen (ehdoton)
 - vähintään kahden eri tahon laatima tekninen raportti (ehdoton)
@@ -14,7 +12,7 @@
 
 Raakadata läheteenä AlienVault OTX
 
-18.1.2020
+# 18.1.2020
 Soveltuvia caseja:
 - Stuxnet hyökkäys
 - Industroyer
@@ -22,7 +20,7 @@ Soveltuvia caseja:
 - Pohjois-Korean hyökkäykset
 - Kiinan APT, mikäli tunnistettavissa operaatioita
 
-joulukuu 2019
+# joulukuu 2019
 Oleellista on tapauksen subjekti ja objektin määrittely, mikä alkaa olla aika selkeää.
 - Objekti on kyberhyökkäys
 - Subjekti on havaittu APT kyberhyökkäys, ei APT ryhmä. Näin ollen APT1 ryhmää ei jatkossa voida pitää tutkimuksen kannalta oleellisena CASEna. 
