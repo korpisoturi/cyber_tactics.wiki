@@ -1,3 +1,6 @@
+7.2.2021
+Aiemmin tehty taktiikan malli ja erittely on hyödyntämiskelpoinen. Kyberoperaatio tarjoaa taksisia valintoja ja mahdollisuuksia eri vaiheissa.
+
 joulukuu 2019
 Taktiikasta kehitetty malli puolestaan oli ristiriidassa yleistyvän Mitre Att&ck mallin kanssa, mutta sen muotoon olin kaikista eniten tyytyväinen. Se mahdollistaa jatkossa taktiikan käsitteistön erittelyn ja tunnistamisen sotilaallisen taktiikan näkökulmasta.  
 
@@ -9,13 +12,3 @@ Alustava taktinen jako vaikuttaa mielekkäältä. Taktiset käsitteet voidaan ja
 3) Johtamisprosessin vaiheiksi. Tämä tarkoittaa, että esimerkiksi tiedustelu, päätöksenteko, organisointi ja maalittaminen ovat osa komentajan suunnitelman toimeenpanoa. 
 
 Luku on myös käsiteanalyysiä taktiikasta.
-
-Time & Space
-Time - Middway
-
-1) Tactical means
-1.2.2020 game observation, callofwar. There is a difference between deception and betrayal. Especially the betrayal was used against own coalition by thanos1995.
-1.2.2020 game observation callofwar. Moral seems to brake before forces, as players just quit.
-2) 
-
-3) 
