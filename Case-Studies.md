@@ -6,7 +6,7 @@
 
 
 7.2.2021
-#Tapauksen valinnassa tulee käyttää seuraavia kriteerejä
+# Tapauksen valinnassa tulee käyttää seuraavia kriteerejä
 - epäilty sotilasyksikkö (ehdoton)
 - yksittäinen operaatio jolla erikoisjoukon käyttötapaus, vaikkakin pitkäkestoinen (ehdoton)
 - vähintään kahden eri tahon laatima tekninen raportti (ehdoton)
