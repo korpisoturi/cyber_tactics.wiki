@@ -83,6 +83,9 @@ Methods
 # Data analysis
 Methods
 Content analysis and coding. Starts with data-driven data-analysis and changes to theory-driven data-analysis.
+
+Online memos are used to support content analysis, especially during data-driven analysis phase.
+
 Analogy
 Tools
 
