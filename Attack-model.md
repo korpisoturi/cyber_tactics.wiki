@@ -1,30 +1,30 @@
 6-7.2.2021 muokatut vaiheet
 
-Operaatio käynnistyy, kun yksikölle on osoitettu maali ja haluttu vaikutus.
+Operaatio käynnistyy, kun kyberyksikölle on osoitettu maali ja haluttu vaikutus.
 
 * Valmistautuminen (viikkoja) 
-* * Tiedustelu OSINT, mahdollisuuksien tunnistaminen ja luettelointi
-* * passiivinen kyber + **"ei-kyber" tuki tarvittaessa**
-* * Joukon kokoaminen: osaaminen ja teknologiat, rekryäminen ja hankinnat
+* * Maalialueen tiedustelu OSINT, mahdollisuuksien (hyökkäysvektorien) tunnistaminen ja luettelointi
+* * Toteutetaan passiivisen kyberin keinoin, voidaan tukea "ei-kyber" tiedustelulla
+* * Perustetaan operaatioyksikkö: tarvittava osaaminen ja välineet, rekryäminen ja hankinnat
 * Siirtyminen kohdealueelle (viikkoja, kuukausia)
 * * Tarvittavan infrastruktuurin rakentaminen
-* * Tiedustelu kohde, palveluiden tunnistaminen
+* * Tunnistettujen hyökkäysvektoreiden tiedustelu, palveluiden tunnistaminen ja luettelointi
 * Tunkeuma (viikkoja - kriittinen vaihe)
-* * Tiedustelu
+* * Tunnistettujen palveluiden tiedustelu, haavoittuvuuksien tunnistaminen ja luettelointi
 * * Haavoittuvuuksien hyväksikäyttö, exploit ohjelmointi ja/tai konfigurointi
-* * "ei-kyber" tuki tarvittaessa**
+* * "ei-kyber" tuki tarvittaessa esimerkiksi fyysisen yhteyden rakentaminen maaliverkkoon
 * Jalansija (päiviä)
-* * Persistenssi
-* * Piiloutuminen
+* * Persistenssi eli pysyvä komentokanava
+* * Piiloutuminen suojaajalta
 * Eteneminen (maaliin) (päiviä, viikkoja)
-* * Privesc, oikeuksien laajentaminen
-* * lateraali verkossa eteneminen
+* * Privesc, oikeuksien laajentaminen tarpeen mukaan
+* * Lateraali verkossa eteneminen tarpeen mukaan
 * Vaikuttaminen (alle sekunti)
 * * kohteena maalijärjestelmän komponentin tiedostot, prosessit tai tietoliikenne
-* * Vaikutuksen toteaminen, **"ei-kyber" tuki tarvittaessa**
-* * Rintamavastuun vaihto, mikäli kyseessä on tukeva operaatio
+* * Vaikutuksen toteaminen, voidaan suorittaa myös kyberin ulkopuolelta eli esimerkiksi todetaan sähköjen katkenneen
+* * Rintamavastuun vaihto, mikäli kyseessä on tukeva operaatio eli esimerkiksi haltuunotettu drone luovutetaan pilotille ohjattavaksi
 * Vetäytyminen (tunteja)
-* * Jälkien peittäminen
+* * Jälkien peittäminen ja mahdollisesti harhaanjohtaminen
 * "Uinuminen"
 * * Persistenssin säilyttäminen
 * * Jatkotiedustelu
