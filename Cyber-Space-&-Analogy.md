@@ -9,8 +9,7 @@ Verkko- ja reititysmuutokset voidaan tulkita liikkeeksi, jossa suojaaja ikään 
 # Taistelukentän elementit
 * Tuli (firepower) - vaikuttamisen suorituskyky. Ilmeneekö taistelun elementit ilman toimijaa?
 - välitön vaikutus, viivästetty vaikutus (vertaa kranaatti - ajastettu räjähde - miina)
-- kyber CIA
-executing commands, processing, adding, deleting, reading or changing information
+- kyber CIA, executing commands, processing, adding, deleting, reading or changing information
 * Liike (maneuver), processing at another site
 - kyber eteneminen IP avaruudessa
 - kyber eteneminen käyttöoikeuksissa
