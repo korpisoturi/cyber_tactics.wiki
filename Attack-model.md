@@ -21,6 +21,7 @@ Operaatio käynnistyy, kun yksikölle on osoitettu maali ja haluttu vaikutus.
 * Vaikuttaminen
 * * kohteena maalijärjestelmän komponentin tiedostot, prosessit tai tietoliikenne
 * * Vaikutuksen toteaminen, **"ei-kyber" tuki tarvittaessa**
+* * Rintamavastuun vaihto, mikäli kyseessä on tukeva operaatio
 * Vetäytyminen
 * * Jälkien peittäminen
 * "Uinuminen"
