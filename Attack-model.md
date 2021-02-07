@@ -1,17 +1,16 @@
 6-7.2.2021 muokatut vaiheet
 * Valmistautuminen
-** Tiedustelu OSINT, passiivinen kyber + "ei-kyber"
+* * Tiedustelu OSINT, passiivinen kyber + "ei-kyber"
 * Siirtyminen
-** Tiedustelu kohde, palveluiden tunnistaminen
+* * Tiedustelu kohde, palveluiden tunnistaminen
 * Tunkeuma
-** Tiedustelu, haavoittuvuuksien tunnistaminen
-** Tiedustelu, haavoittuvuuksien hyväksikäyttö
-** Tarvittaessa "ei-kyber" tuki 
+* * Tiedustelu, haavoittuvuuksien hyväksikäyttö
+* * Tarvittaessa "ei-kyber" tuki 
 * Jalansija
-** Persistenssi
+* * Persistenssi
 * Eteneminen 
-** Privesc
-** lateraali verkossa eteneminen
+* * Privesc
+* * lateraali verkossa eteneminen
 * Vaikuttaminen
 * Vetäytyminen
 
