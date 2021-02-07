@@ -2,6 +2,8 @@
 
 Operaatio käynnistyy, kun kyberyksikölle on osoitettu maali ja haluttu vaikutus. HUOM!. Mikäli maalista löytyy tunnistettu haavoittuvuus tai jalansija on hankittu aikaisemmin, voidaan koko operaatio suorittaa muutamasta tunnista muutamaan vuorokauteen.
 
+Vaikka itse maaliin etenemisessä kyberhyökkäys on varsin opportunistinen eli hyväksikäytetään tunnistettuja mahdollisuuksia, lopullinen maali on operaatiolle käsketty. Kyberoperaatiolle kannattanee kuitenkin käskeä mahdollisuuksien mukaan myös toissijaisia maaleja kohdeverkosta.
+
 * Valmistautuminen (viikkoja) 
 * * Maalialueen tiedustelu OSINT, mahdollisuuksien (hyökkäysvektorien) tunnistaminen ja luettelointi
 * * Toteutetaan passiivisen kyberin keinoin, voidaan tukea "ei-kyber" tiedustelulla
