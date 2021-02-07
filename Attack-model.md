@@ -8,20 +8,20 @@ Vaikka itse maaliin etenemisessä kyberhyökkäys on varsin opportunistinen eli 
 * * Maalialueen tiedustelu OSINT, mahdollisuuksien (hyökkäysvektorien) tunnistaminen ja luettelointi
 * * Toteutetaan passiivisen kyberin keinoin, voidaan tukea "ei-kyber" tiedustelulla
 * * Perustetaan operaatioyksikkö: tarvittava osaaminen ja välineet, rekryäminen ja hankinnat
-* Siirtyminen kohdealueelle (viikkoja, kuukausia)
+* Siirtyminen kohdealueelle, operaation perustaminen  (viikkoja, kuukausia)
 * * Tarvittavan infrastruktuurin rakentaminen
 * * Tunnistettujen hyökkäysvektoreiden tiedustelu, palveluiden tunnistaminen ja luettelointi
-* Tunkeuma (viikkoja - kriittinen vaihe)
+* Tunkeuma maalisysteemiin, kohdeverkkoon (viikkoja - kriittinen vaihe)
 * * Tunnistettujen palveluiden tiedustelu, haavoittuvuuksien tunnistaminen ja luettelointi
 * * Haavoittuvuuksien hyväksikäyttö, exploit ohjelmointi ja/tai konfigurointi
 * * "ei-kyber" tuki tarvittaessa esimerkiksi fyysisen yhteyden rakentaminen maaliverkkoon
-* Jalansija (päiviä)
+* Jalansija maalisysteemissä, kohdeverkossa (päiviä)
 * * Persistenssi eli pysyvä komentokanava
 * * Piiloutuminen suojaajalta
-* Eteneminen (maaliin) (päiviä, viikkoja)
+* Eteneminen maaliin (päiviä, viikkoja)
 * * Privesc, oikeuksien laajentaminen tarpeen mukaan
 * * Lateraali verkossa eteneminen tarpeen mukaan
-* Vaikuttaminen (alle sekunti)
+* Vaikuttaminen maaliin (alle sekunti)
 * * kohteena maalijärjestelmän komponentin tiedostot, prosessit tai tietoliikenne
 * * Vaikutuksen toteaminen, voidaan suorittaa myös kyberin ulkopuolelta eli esimerkiksi todetaan sähköjen katkenneen
 * * Rintamavastuun vaihto, mikäli kyseessä on tukeva operaatio eli esimerkiksi haltuunotettu drone luovutetaan pilotille ohjattavaksi
