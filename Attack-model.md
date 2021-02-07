@@ -9,7 +9,8 @@ Operaatio käynnistyy, kun yksikölle on osoitettu maali ja haluttu vaikutus.
 * * Tarvittavan infrastruktuurin rakentaminen
 * * Tiedustelu kohde, palveluiden tunnistaminen
 * Tunkeuma
-* * Tiedustelu, haavoittuvuuksien hyväksikäyttö
+* * Tiedustelu
+* * Haavoittuvuuksien hyväksikäyttö, exploit ohjelmointi ja/tai konfigurointi
 * * "ei-kyber" tuki tarvittaessa**
 * Jalansija
 * * Persistenssi
