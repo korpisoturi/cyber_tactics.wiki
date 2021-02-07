@@ -6,24 +6,24 @@ Operaatio käynnistyy, kun yksikölle on osoitettu maali ja haluttu vaikutus.
 * * Tiedustelu OSINT, mahdollisuuksien tunnistaminen ja luettelointi
 * * passiivinen kyber + **"ei-kyber" tuki tarvittaessa**
 * * Joukon kokoaminen: osaaminen ja teknologiat, rekryäminen ja hankinnat
-* Siirtyminen (kohteeseen) (viikkoja, kuukausia)
+* Siirtyminen kohdealueelle (viikkoja, kuukausia)
 * * Tarvittavan infrastruktuurin rakentaminen
 * * Tiedustelu kohde, palveluiden tunnistaminen
 * Tunkeuma (viikkoja - kriittinen vaihe)
 * * Tiedustelu
 * * Haavoittuvuuksien hyväksikäyttö, exploit ohjelmointi ja/tai konfigurointi
 * * "ei-kyber" tuki tarvittaessa**
-* Jalansija
+* Jalansija (päiviä)
 * * Persistenssi
 * * Piiloutuminen
-* Eteneminen (maaliin) 
+* Eteneminen (maaliin) (päiviä, viikkoja)
 * * Privesc, oikeuksien laajentaminen
 * * lateraali verkossa eteneminen
-* Vaikuttaminen
+* Vaikuttaminen (alle sekunti)
 * * kohteena maalijärjestelmän komponentin tiedostot, prosessit tai tietoliikenne
 * * Vaikutuksen toteaminen, **"ei-kyber" tuki tarvittaessa**
 * * Rintamavastuun vaihto, mikäli kyseessä on tukeva operaatio
-* Vetäytyminen
+* Vetäytyminen (tunteja)
 * * Jälkien peittäminen
 * "Uinuminen"
 * * Persistenssin säilyttäminen
