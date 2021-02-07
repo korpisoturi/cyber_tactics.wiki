@@ -3,14 +3,14 @@
 Operaatio käynnistyy, kun yksikölle on osoitettu maali ja haluttu vaikutus.
 
 * Valmistautuminen
-* * Tiedustelu OSINT, passiivinen kyber + "ei-kyber" tuki tarvittaessa
+* * Tiedustelu OSINT, passiivinen kyber + **"ei-kyber" tuki tarvittaessa**
 * * Joukon kokoaminen: osaaminen ja teknologiat, rekryäminen ja hankinnat
 * Siirtyminen (kohteeseen)
 * * Tarvittavan infrastruktuurin rakentaminen
 * * Tiedustelu kohde, palveluiden tunnistaminen
 * Tunkeuma
 * * Tiedustelu, haavoittuvuuksien hyväksikäyttö
-* * Tarvittaessa "ei-kyber" tuki tarvittaessa
+* * **Tarvittaessa "ei-kyber" tuki tarvittaessa**
 * Jalansija
 * * Persistenssi
 * * Piiloutuminen
@@ -19,7 +19,7 @@ Operaatio käynnistyy, kun yksikölle on osoitettu maali ja haluttu vaikutus.
 * * lateraali verkossa eteneminen
 * Vaikuttaminen
 * * kohteena maalijärjestelmän komponentin tiedostot, prosessit tai tietoliikenne
-* * Vaikutuksen toteaminen, "ei-kyber" tuki tarvittaessa
+* * Vaikutuksen toteaminen, **"ei-kyber" tuki tarvittaessa**
 * Vetäytyminen
 * * Jälkien peittäminen
 * "Uinuminen"
