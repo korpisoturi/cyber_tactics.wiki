@@ -1,5 +1,12 @@
 7.2.2021
-Tapauksen valinnassa tulee käyttää seuraavia kriteerejä
+# Tapauksia ja lähteitä
+## Stuxnet
+
+## Industroyer (crashoverride)
+
+
+7.2.2021
+#Tapauksen valinnassa tulee käyttää seuraavia kriteerejä
 - epäilty sotilasyksikkö (ehdoton)
 - yksittäinen operaatio jolla erikoisjoukon käyttötapaus, vaikkakin pitkäkestoinen (ehdoton)
 - vähintään kahden eri tahon laatima tekninen raportti (ehdoton)
