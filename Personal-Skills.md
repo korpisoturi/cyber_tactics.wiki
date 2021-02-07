@@ -1,3 +1,6 @@
+# Writing and English
+- kontaktoi kielenhuolto
+
 # Research
 - Case Study, hankittu opinnoilla
 - Research methods, hankittu opinnoilla
