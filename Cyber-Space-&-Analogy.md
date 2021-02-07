@@ -1,4 +1,9 @@
-Tavoite on mallintaa kyberavaruus taistelukentän näkökulmasta.
+7.2.2021
+
+Tavoite on mallintaa kyberavaruus taistelukentän näkökulmasta. Muutama tunnistettu käsite.
+Koventaminen on taistelukentän muokkaamista siten, että hyökäääjän mahdollisuuksia rajataan.
+Hunajapurkit ja verkot ovat valemaalien asettamista hyökkääjän harhauttamiseksi.
+Verkko- ja reititysmuutokset voidaan tulkita liikkeeksi, jossa suojaaja ikään kuin siirtää infransa kyberissä eri sijaintiin. Varsinaiset teknologiamuutokset tulkitaan mielestäni koventamiseksi.
 
 
 # Taistelukentän elementit
@@ -24,9 +29,10 @@ Voisiko liike olla myös ympäristön ominaisuuksien vaihtamista, jollon paikall
 * Kyberaseet ovat teknisesti erittäin maalisidonnaisia. Esimerkiksi Metasploitin exploitit. 
 
 # Rakenne 
-* Verkko (ISO/OSI)
-* Prosessorointi
-* Tietovarasto
+* Verkko (ISO/OSI), tietoliikennemaalit
+* Prosessorointi, prosessimaalit
+* Tietovarasto, tiedostomaalit
+
 * Editing the battle ground:
 - Protection, hardening vs. removing anti-virus
 - Maneuver, network isolation vs. passing firewalls
