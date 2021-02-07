@@ -1,4 +1,6 @@
 7.2.2021
+
+7.2.2021
 Aiemmin tehty taktiikan malli ja erittely on hyödyntämiskelpoinen. Kyberoperaatio tarjoaa taksisia valintoja ja mahdollisuuksia eri vaiheissa.
 
 joulukuu 2019, tarkennettu 7.2.2021 esimerkein
