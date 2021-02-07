@@ -1,6 +1,6 @@
 6-7.2.2021 muokatut vaiheet
 
-Operaatio käynnistyy, kun kyberyksikölle on osoitettu maali ja haluttu vaikutus.
+Operaatio käynnistyy, kun kyberyksikölle on osoitettu maali ja haluttu vaikutus. HUOM!. Mikäli maalista löytyy tunnistettu haavoittuvuus tai jalansija on hankittu aikaisemmin, voidaan koko operaatio suorittaa muutamasta tunnista muutamaan vuorokauteen.
 
 * Valmistautuminen (viikkoja) 
 * * Maalialueen tiedustelu OSINT, mahdollisuuksien (hyökkäysvektorien) tunnistaminen ja luettelointi
