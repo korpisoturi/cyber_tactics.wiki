@@ -2,6 +2,7 @@
 Käynnistetty artikkelin/kappaleen sisällön jäsentäminen. Tarkastelun rakenne on tarkentunut aikaisemman pyörittelyn myötä.
 * Käyttötapaukset
 * Kohteet/Maalit
+* Uhkat
 * Organisaatio
 * Henkilöstö
 * Varusteet
