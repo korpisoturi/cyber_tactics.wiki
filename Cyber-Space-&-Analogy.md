@@ -5,6 +5,10 @@ Koventaminen on taistelukentän muokkaamista siten, että hyökäääjän mahdol
 Hunajapurkit ja verkot ovat valemaalien asettamista hyökkääjän harhauttamiseksi.
 Verkko- ja reititysmuutokset voidaan tulkita liikkeeksi, jossa suojaaja ikään kuin siirtää infransa kyberissä eri sijaintiin. Varsinaiset teknologiamuutokset tulkitaan mielestäni koventamiseksi.
 
+* Taistelukentän elementit
+* Maalit
+* Rakenne ja rajaukset
+
 
 # Taistelukentän elementit
 * Tuli (firepower) - vaikuttamisen suorituskyky. Ilmeneekö taistelun elementit ilman toimijaa?
