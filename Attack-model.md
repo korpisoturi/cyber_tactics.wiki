@@ -1,4 +1,7 @@
 6-7.2.2021 muokatut vaiheet
+
+Operaatio käynnistyy, kun yksikölle on osoitettu maali ja haluttu vaikutus.
+
 * Valmistautuminen
 * * Tiedustelu OSINT, passiivinen kyber + "ei-kyber" tuki tarvittaessa
 * * Joukon kokoaminen: osaaminen ja teknologiat, rekryäminen ja hankinnat
