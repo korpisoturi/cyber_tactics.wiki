@@ -27,6 +27,7 @@ Vaikka itse maaliin etenemisessä kyberhyökkäys on varsin opportunistinen eli 
 * * Rintamavastuun vaihto, mikäli kyseessä on tukeva operaatio eli esimerkiksi haltuunotettu drone luovutetaan pilotille ohjattavaksi
 * Vetäytyminen (tunteja)
 * * Jälkien peittäminen ja mahdollisesti harhaanjohtaminen
+* * Mahdollisesti rintamavastuun vaihto "ei-kyber" joukoille
 * "Uinuminen"
 * * Persistenssin säilyttäminen
 * * Jatkotiedustelu
