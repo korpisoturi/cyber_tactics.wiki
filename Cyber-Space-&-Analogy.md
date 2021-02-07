@@ -24,10 +24,7 @@ Voisiko liike olla myös ympäristön ominaisuuksien vaihtamista, jollon paikall
 # Maalit ja maalitasot
 * Maalisysteemi eli esimerkiksi ilmavalvonnan tietojärjestelmä
 * Maalikomponentti eli esimerkiksi yksittäinen tietokone (host)
-* Maaliolio (tietoliikennepaketti, prosessi, tiedosto)
-* Relationships between entities: process, file, packet
-* Attributes of the entities: static, dynamic
-* Information as a target (C I A)
+* Maaliolio (tietoliikennepaketti, prosessi, tiedosto), information as a target (C I A)
 
 * Kyberaseet ovat teknisesti erittäin maalisidonnaisia. Esimerkiksi Metasploitin exploitit. 
 
