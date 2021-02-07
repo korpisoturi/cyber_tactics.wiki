@@ -5,7 +5,6 @@
 * Siirtyminen (kohteeseen)
 * * Tiedustelu kohde, palveluiden tunnistaminen
 * * Tarvittavan infrastruktuurin rakentaminen
-* * * * 
 * Tunkeuma
 * * Tiedustelu, haavoittuvuuksien hyväksikäyttö
 * * Tarvittaessa "ei-kyber" tuki tarvittaessa
