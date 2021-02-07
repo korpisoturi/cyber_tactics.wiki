@@ -3,7 +3,7 @@
 * [Supporting Tools](Supporting-Tools)
 * [Personal Skills](Personal-Skills)
 # Memos
-* [Organization Model](Special-Operations-Forces-model)
+* [Organization Model](Organization-model)
 * [Attack Model](Attack-model)
 * [Tactics Model](Tactics-model)
 * [Cyber Space](Cyber-Space-&-Analogy)
