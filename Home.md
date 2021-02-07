@@ -1,5 +1,6 @@
 # Planning
 * [Research Plan](Research-Plan)
+* [Structure](Structure)
 * [Supporting Tools](Supporting-Tools)
 * [Personal Skills](Personal-Skills)
 # Memos
