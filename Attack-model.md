@@ -2,13 +2,14 @@
 
 Operaatio käynnistyy, kun yksikölle on osoitettu maali ja haluttu vaikutus.
 
-* Valmistautuminen
-* * Tiedustelu OSINT, passiivinen kyber + **"ei-kyber" tuki tarvittaessa**
+* Valmistautuminen (viikkoja) 
+* * Tiedustelu OSINT, mahdollisuuksien tunnistaminen ja luettelointi
+* * passiivinen kyber + **"ei-kyber" tuki tarvittaessa**
 * * Joukon kokoaminen: osaaminen ja teknologiat, rekryäminen ja hankinnat
-* Siirtyminen (kohteeseen)
+* Siirtyminen (kohteeseen) (viikkoja, kuukausia)
 * * Tarvittavan infrastruktuurin rakentaminen
 * * Tiedustelu kohde, palveluiden tunnistaminen
-* Tunkeuma
+* Tunkeuma (viikkoja - kriittinen vaihe)
 * * Tiedustelu
 * * Haavoittuvuuksien hyväksikäyttö, exploit ohjelmointi ja/tai konfigurointi
 * * "ei-kyber" tuki tarvittaessa**
