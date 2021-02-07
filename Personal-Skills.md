@@ -6,12 +6,12 @@
 - Opinnäytetöiden ohjaus, hankittu töissä
 
 # Cyber
-- HTB, pro hacker
-- Challenges, ok
-- Hackdays ok
+- HTB: pro hacker 7/2021
+- Hackerone: first report accepted 2/2021
+- Hackdays: Lähitapiola 2018, 2019; RDVelho 2019.
 - Tekninen auditointi ja testaus, hankittu töissä
 
 # Tactics
 - Huttunen, ok
 - Kesseli, ok 
-- Hanska, ok
+- Opinnot, ok
