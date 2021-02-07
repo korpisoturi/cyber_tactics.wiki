@@ -1,10 +1,10 @@
 6-7.2.2021 muokatut vaiheet
 * Valmistautuminen
 * * Tiedustelu OSINT, passiivinen kyber + "ei-kyber" tuki tarvittaessa
-* * Joukon kokoaminen: osaaminen ja teknologiat
+* * Joukon kokoaminen: osaaminen ja teknologiat, rekryäminen ja hankinnat
 * Siirtyminen (kohteeseen)
-* * Tiedustelu kohde, palveluiden tunnistaminen
 * * Tarvittavan infrastruktuurin rakentaminen
+* * Tiedustelu kohde, palveluiden tunnistaminen
 * Tunkeuma
 * * Tiedustelu, haavoittuvuuksien hyväksikäyttö
 * * Tarvittaessa "ei-kyber" tuki tarvittaessa
