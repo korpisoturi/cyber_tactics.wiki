@@ -23,8 +23,8 @@ Voisiko liike olla myös ympäristön ominaisuuksien vaihtamista, jollon paikall
 - mutta jos hyökkääjän hallussa oleva päätelaite reititetään eri verkkkosegmenttiin, on hyökkääjä käytännössä siirtynyt uuteen paikkaan.
 
 # Maalit ja maalitasot
-* Maalisysteemi
-* Maalikomponentti
+* Maalisysteemi eli esimerkiksi ilmavalvonnan tietojärjestelmä
+* Maalikomponentti eli esimerkiksi yksittäinen tietokone (host)
 * Maaliolio (tietoliikennepaketti, prosessi, tiedosto)
 * Relationships between entities: process, file, packet
 * Attributes of the entities: static, dynamic
