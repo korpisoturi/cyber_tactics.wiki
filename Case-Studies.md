@@ -1,15 +1,24 @@
+7.2.2021
+Tapauksen valinnassa tulee käyttää seuraavia kriteerejä
+- epäilty sotilasyksikkö (ehdoton)
+- yksittäinen operaatio jolla erikoisjoukon käyttötapaus, vaikkakin pitkäkestoinen (ehdoton)
+- vähintään kahden eri tahon laatima tekninen raportti (ehdoton)
+- tapauksesta löytyy tieteellisiä raportteja (suositus)
+
+Raakadata läheteenä AlienVault OTX
+
 18.1.2020
 Soveltuvia caseja:
 - Stuxnet hyökkäys
 - Industroyer
 - Iranin hyökkäykset
 - Pohjois-Korean hyökkäykset
-- Kiinan APT
+- Kiinan APT, mikäli tunnistettavissa operaatioita
 
 joulukuu 2019
 Oleellista on tapauksen subjekti ja objektin määrittely, mikä alkaa olla aika selkeää.
 - Objekti on kyberhyökkäys
-- Subjekti on havaittu APT kyberhyökkäys, ei APT ryhmä. Näin ollen APT1 ryhmää ei jatkossa voida pitää tutkimuksen kannalta oleellisen CASEna. 
+- Subjekti on havaittu APT kyberhyökkäys, ei APT ryhmä. Näin ollen APT1 ryhmää ei jatkossa voida pitää tutkimuksen kannalta oleellisena CASEna. 
 
 Tapausten valinnan kriteeristö
 Vastaavuus
@@ -28,4 +37,4 @@ Datan keräys- hyödynnä eri lähteitä
 - uutisointi
 
 Data-analyysi
-- käytä seurannassa muodostettuja malleja
+- käytä ensimmäisessä vaiheessa muodostettuja malleja
