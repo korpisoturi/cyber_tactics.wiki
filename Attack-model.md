@@ -10,7 +10,7 @@ Operaatio käynnistyy, kun yksikölle on osoitettu maali ja haluttu vaikutus.
 * * Tiedustelu kohde, palveluiden tunnistaminen
 * Tunkeuma
 * * Tiedustelu, haavoittuvuuksien hyväksikäyttö
-* * **Tarvittaessa "ei-kyber" tuki tarvittaessa**
+* * "ei-kyber" tuki tarvittaessa**
 * Jalansija
 * * Persistenssi
 * * Piiloutuminen
