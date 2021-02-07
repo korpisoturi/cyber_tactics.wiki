@@ -1,18 +1,28 @@
 6-7.2.2021 muokatut vaiheet
 * Valmistautuminen
-* * Tiedustelu OSINT, passiivinen kyber + "ei-kyber"
-* Siirtyminen
+* * Tiedustelu OSINT, passiivinen kyber + "ei-kyber" tuki tarvittaessa
+* * Joukon kokoaminen: osaaminen ja teknologiat
+* Siirtyminen (kohteeseen)
 * * Tiedustelu kohde, palveluiden tunnistaminen
+* * Tarvittavan infrastruktuurin rakentaminen
+* * * * 
 * Tunkeuma
 * * Tiedustelu, haavoittuvuuksien hyväksikäyttö
-* * Tarvittaessa "ei-kyber" tuki 
+* * Tarvittaessa "ei-kyber" tuki tarvittaessa
 * Jalansija
 * * Persistenssi
-* Eteneminen 
-* * Privesc
+* * Piiloutuminen
+* Eteneminen (maaliin) 
+* * Privesc, oikeuksien laajentaminen
 * * lateraali verkossa eteneminen
 * Vaikuttaminen
+* * kohteena maalijärjestelmän komponentin tiedostot, prosessit tai tietoliikenne
+* * Vaikutuksen toteaminen, "ei-kyber" tuki tarvittaessa
 * Vetäytyminen
+* * Jälkien peittäminen
+* "Uinuminen"
+* * Persistenssin säilyttäminen
+* * Jatkotiedustelu
 
 3.2.2021
 Kyberjoukkkoja ei voida käyttää tavanomaisten joukkojen tapaan. Keskustelu ohjaajan kanssa.
