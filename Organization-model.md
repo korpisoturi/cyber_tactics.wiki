@@ -1,12 +1,26 @@
 6.2.2021
 Käynnistetty artikkelin/kappaleen sisällön jäsentäminen. Tarkastelun rakenne on tarkentunut aikaisemman pyörittelyn myötä.
 * Käyttötapaukset
+* * sabotaasi, vakoilu, tukevat operaatiot
 * Kohteet/Maalit
+* * maalittaminen
+* * maalisysteemi, maalikomponentti, maaliolio
 * Uhkat
+* * sisäiset
+* * ulkoiset
 * Organisaatio
+* * komento
+* * operatiivinen
+* * tukevat
 * Henkilöstö
+* * taidot
+* * rekrytointi
+* * koulutus
 * Varusteet
+* * räätälöidyt
+* * kyberasejärjestelmä
 * Taktiikat
+* * räätälöidyt
 
 Kirjoittaessa käsitellään rinnan erikoisjoukkoja ja kyberjoukkoja. Lähteenä: historialliset dokumentit WWII, ohjesäännöt, manuaalit ja tutkimusraportit.
 Analyysistä syntyy kaksi tukevaa luonnosta, jotka tukevat analyysiä ja viittauksia.
