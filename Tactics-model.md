@@ -1,5 +1,10 @@
 7.2.2021
 
+* Taktiikka
+* Taktiikan keinot suorituskyvyn parantamisessa ja optimoinnissa
+* Taktiikan välitavoitteet
+* Taktinen johtamisprosessi
+
 7.2.2021
 Aiemmin tehty taktiikan malli ja erittely on hyödyntämiskelpoinen. Kyberoperaatio tarjoaa taksisia valintoja ja mahdollisuuksia eri vaiheissa.
 
