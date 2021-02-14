@@ -1,4 +1,4 @@
-6-7.2.2021 muokatut vaiheet
+6-7.2.2021 muokatut vaiheet, päivitetty ilmentymismuodoilla 14.2.2021
 
 Operaatio käynnistyy, kun kyberyksikölle on osoitettu maali ja haluttu vaikutus. HUOM!. Mikäli maalista löytyy tunnistettu haavoittuvuus tai jalansija on hankittu aikaisemmin, voidaan koko operaatio suorittaa muutamasta tunnista muutamaan vuorokauteen.
 
@@ -6,17 +6,23 @@ Vaikka itse maaliin etenemisessä kyberhyökkäys on varsin opportunistinen eli 
 
 * Valmistautuminen (viikkoja) 
 * * Maalialueen tiedustelu OSINT, mahdollisuuksien (hyökkäysvektorien) tunnistaminen ja luettelointi
+* * * tietojen etsiminen google, dnsdumpster, shodan, hankintailmoitukset
 * * Toteutetaan passiivisen kyberin keinoin, voidaan tukea "ei-kyber" tiedustelulla
 * * Perustetaan operaatioyksikkö: tarvittava osaaminen ja välineet, rekryäminen ja hankinnat
 * Siirtyminen kohdealueelle, operaation perustaminen  (viikkoja, kuukausia)
 * * Tarvittavan infrastruktuurin rakentaminen
+* * * kohdetta simuloiva testiympäristö
 * * Tunnistettujen hyökkäysvektoreiden tiedustelu, palveluiden tunnistaminen ja luettelointi
+* * * skannaukset, nmap
 * Tunkeuma maalisysteemiin, kohdeverkkoon (viikkoja - kriittinen vaihe)
 * * Tunnistettujen palveluiden tiedustelu, haavoittuvuuksien tunnistaminen ja luettelointi
+* * * nmap skriptit, www haavoittuvuusskannaukset, erilaiset enumerointityökalut
 * * Haavoittuvuuksien hyväksikäyttö, exploit ohjelmointi ja/tai konfigurointi
+* * * metasploitable, edb, omat ohjelmistotuotanto
 * * "ei-kyber" tuki tarvittaessa esimerkiksi fyysisen yhteyden rakentaminen maaliverkkoon
 * Jalansija maalisysteemissä, kohdeverkossa (päiviä)
 * * Persistenssi eli pysyvä komentokanava
+* * * ajastukset & käynnitykset, erillinen komentokanavaohjelma
 * * Piiloutuminen suojaajalta
 * Eteneminen maaliin (päiviä, viikkoja)
 * * Privesc, oikeuksien laajentaminen tarpeen mukaan
@@ -27,7 +33,7 @@ Vaikka itse maaliin etenemisessä kyberhyökkäys on varsin opportunistinen eli 
 * * Rintamavastuun vaihto, mikäli kyseessä on tukeva operaatio eli esimerkiksi haltuunotettu drone luovutetaan pilotille ohjattavaksi
 * Vetäytyminen (tunteja)
 * * Jälkien peittäminen ja mahdollisesti harhaanjohtaminen
-* * Mahdollisesti rintamavastuun vaihto "ei-kyber" joukoille
+* * * lokien poistaminen ja muuntelu
 * "Uinuminen"
 * * Persistenssin säilyttäminen
 * * Jatkotiedustelu
