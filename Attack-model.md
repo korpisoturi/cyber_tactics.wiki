@@ -8,10 +8,12 @@ Vaikka itse maaliin etenemisessä kyberhyökkäys on varsin opportunistinen eli 
 * * Maalialueen tiedustelu OSINT, mahdollisuuksien (hyökkäysvektorien) tunnistaminen ja luettelointi
 * * * tietojen etsiminen google, dnsdumpster, shodan, hankintailmoitukset
 * * Toteutetaan passiivisen kyberin keinoin, voidaan tukea "ei-kyber" tiedustelulla
+* * * social engineering
 * * Perustetaan operaatioyksikkö: tarvittava osaaminen ja välineet, rekryäminen ja hankinnat
 * Siirtyminen kohdealueelle, operaation perustaminen  (viikkoja, kuukausia)
 * * Tarvittavan infrastruktuurin rakentaminen
 * * * kohdetta simuloiva testiympäristö
+* * * hyökkäyskoneiden asentaminen, hyökkäysverkon laatiminen, hyppypalvelimien hankinta
 * * Tunnistettujen hyökkäysvektoreiden tiedustelu, palveluiden tunnistaminen ja luettelointi
 * * * skannaukset, nmap
 * Tunkeuma maalisysteemiin, kohdeverkkoon (viikkoja - kriittinen vaihe)
@@ -24,6 +26,7 @@ Vaikka itse maaliin etenemisessä kyberhyökkäys on varsin opportunistinen eli 
 * * Persistenssi eli pysyvä komentokanava
 * * * ajastukset & käynnitykset, erillinen komentokanavaohjelma
 * * Piiloutuminen suojaajalta
+* * * kotiinsoitto kerran vuorokaudessa tai harvemmin
 * Eteneminen maaliin (päiviä, viikkoja)
 * * Privesc, oikeuksien laajentaminen tarpeen mukaan
 * * Lateraali verkossa eteneminen tarpeen mukaan
