@@ -7,7 +7,7 @@ Operaatio käynnistyy, kun kyberyksikölle on osoitettu maali ja haluttu vaikutu
 Vaikka itse maaliin etenemisessä kyberhyökkäys on varsin opportunistinen eli hyväksikäytetään tunnistettuja mahdollisuuksia, lopullinen maali on operaatiolle käsketty. Kyberoperaatiolle kannattanee kuitenkin käskeä mahdollisuuksien mukaan myös toissijaisia maaleja kohdeverkosta.
 
 * Valmistautuminen (viikkoja) 
-* * Maalialueen tiedustelu OSINT, mahdollisuuksien (hyökkäysvektorien) tunnistaminen ja luettelointi
+  * Maalialueen tiedustelu OSINT, mahdollisuuksien (hyökkäysvektorien) tunnistaminen ja luettelointi
 * * * tietojen etsiminen google, dnsdumpster, shodan, hankintailmoitukset
 * * Toteutetaan passiivisen kyberin keinoin, voidaan tukea "ei-kyber" tiedustelulla
 * * * social engineering
