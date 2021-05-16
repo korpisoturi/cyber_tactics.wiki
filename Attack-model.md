@@ -1,3 +1,5 @@
+16.5.2021 päivitetty HTB ideoilla sekä vaihtoehtoisella tavoitteella, jossa ei haluta pysyä salassa vaan pitää saavutettu palvelin. Lisäksi myös eteneminen "alaspäin" eli pakoon virtualisointiympäristöstä kohti alustaa. 
+
 6-7.2.2021 muokatut vaiheet, päivitetty ilmentymismuodoilla 14.2.2021
 
 Operaatio käynnistyy, kun kyberyksikölle on osoitettu maali ja haluttu vaikutus. HUOM!. Mikäli maalista löytyy tunnistettu haavoittuvuus tai jalansija on hankittu aikaisemmin, voidaan koko operaatio suorittaa muutamasta tunnista muutamaan vuorokauteen.
@@ -14,6 +16,7 @@ Vaikka itse maaliin etenemisessä kyberhyökkäys on varsin opportunistinen eli 
 * * Tarvittavan infrastruktuurin rakentaminen
 * * * kohdetta simuloiva testiympäristö
 * * * hyökkäyskoneiden asentaminen, hyökkäysverkon laatiminen, hyppypalvelimien hankinta
+* * * asejärjestelmän rakentaminen
 * * Tunnistettujen hyökkäysvektoreiden tiedustelu, palveluiden tunnistaminen ja luettelointi
 * * * skannaukset, nmap
 * Tunkeuma maalisysteemiin, kohdeverkkoon (viikkoja - kriittinen vaihe)
@@ -29,18 +32,19 @@ Vaikka itse maaliin etenemisessä kyberhyökkäys on varsin opportunistinen eli 
 * * * kotiinsoitto kerran vuorokaudessa tai harvemmin
 * Eteneminen maaliin (päiviä, viikkoja)
 * * Privesc, oikeuksien laajentaminen tarpeen mukaan
-* * Lateraali verkossa eteneminen tarpeen mukaan
-* Vaikuttaminen maaliin (alle sekunti)
+* * Lateraali sekä horisontaali (ylös ja alas) verkossa eteneminen tarpeen mukaan
+* Vaikuttaminen maaliin (alle sekunti tai pitkäkestoinen vaikuttaminen)
 * * kohteena maalijärjestelmän komponentin tiedostot, prosessit tai tietoliikenne
 * * Vaikutuksen toteaminen, voidaan suorittaa myös kyberin ulkopuolelta eli esimerkiksi todetaan sähköjen katkenneen
 * * Rintamavastuun vaihto, mikäli kyseessä on tukeva operaatio eli esimerkiksi haltuunotettu drone luovutetaan pilotille ohjattavaksi
-* Vetäytyminen (tunteja)
+* V1: Vetäytyminen (tunteja)
 * * Jälkien peittäminen ja mahdollisesti harhaanjohtaminen
-* * * lokien poistaminen ja muuntelu
+* * * lokien, tiedostojen poistaminen ja muuntelu
 * "Uinuminen"
 * * Persistenssin säilyttäminen
 * * Jatkotiedustelu
-
+* V2: Kohteen haltuunotto
+* * Kohteen koventaminen takaisinoton estämiseksi
 3.2.2021
 Kyberjoukkkoja ei voida käyttää tavanomaisten joukkojen tapaan. Keskustelu ohjaajan kanssa.
 
