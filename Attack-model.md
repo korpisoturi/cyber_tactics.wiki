@@ -1,3 +1,4 @@
+
 16.5.2021 päivitetty HTB ideoilla sekä vaihtoehtoisella tavoitteella, jossa ei haluta pysyä salassa vaan pitää saavutettu palvelin. Lisäksi myös eteneminen "alaspäin" eli pakoon virtualisointiympäristöstä kohti alustaa. 
 
 6-7.2.2021 muokatut vaiheet, päivitetty ilmentymismuodoilla 14.2.2021
@@ -24,7 +25,11 @@ Vaikka itse maaliin etenemisessä kyberhyökkäys on varsin opportunistinen eli 
     * nmap skriptit, www haavoittuvuusskannaukset, erilaiset enumerointityökalut
   * Haavoittuvuuksien hyväksikäyttö, exploit ohjelmointi ja/tai konfigurointi
     * metasploitable, edb, omat ohjelmistotuotanto
+  * haittaohjelman lähettäminen esimerkiksi sähköpostitiedostolla
   * "ei-kyber" tuki tarvittaessa esimerkiksi fyysisen yhteyden rakentaminen maaliverkkoon
+  * käyttäjätunnusten saaminen esimerkiksi phishing avulla
+  * hyökkäys toimitusketjun kautta esimerkiksi tarjoamalla open source koodia kriittiselle infrastruktuurille luotettavasti vuosikausia (voidaan käyttää myös kiristämiseen.
+  * sisäisen käyttäjän suostuttelu tai kiristäminen
 * Jalansija maalisysteemissä, kohdeverkossa (päiviä)
   * Persistenssi eli pysyvä komentokanava
     * ajastukset & käynnitykset, erillinen komentokanavaohjelma
