@@ -14,7 +14,3 @@
 - Hackdays: Lähitapiola 2018, 2019; RDVelho 2019.
 - Tekninen auditointi ja testaus, hankittu töissä
 
-# Tactics
-- Huttunen, ok
-- Kesseli, ok 
-- Opinnot, ok
