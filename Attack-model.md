@@ -1,3 +1,39 @@
+22.11.2021 päivitetty keskustelujen (HK) sekä [kyberkäsikirjan](https://www.doria.fi/handle/10024/173254) havaintojen perusteella.
+* Valmistautuminen
+  * Maalialueen tiedustelu mahdollisuuksien tunnistamikseksi
+    * OSINT ja muu tiedustelu
+  * Taktisen yksikön kiinnittäminen: tarvittava osaaminen ja välineistö, harjoittelu sekä testaaminen
+* Siirtyminen kohdealueelle
+  * Tarvittavan infrastruktuurin käyttöönotto
+    * kohdetta simuloiva testiympäristö
+    * hyökkäyskoneet ja ohjelmistot
+  * Tunnistettujen hyökkäysvektoreiden tiedustelu, palveluiden tunnistaminen ja luettelointi
+    * aktiivinen tiedustelu
+* Tunkeuma maalisysteemiin (kohdeverkkoon tai järjestelmään)
+  * Tunnistettujen palveluiden tiedustelu, haavoittuvuuksien tunnistaminen ja luettelointi
+    * haavoittuvuus/exploit
+    * käyttäjätunnusten ja käyttöoikeuden hankkiminen
+    * yhteyden rakentaminen
+    * järjestelmän toiminnallisuuden ja heikkouksien hyväksikäyttö
+* Jalansijan varmistaminen maalisysteemissä
+  * Persistenssi eli pysyvä komentokanava (jatkuva tai säännöllinen)
+* Eteneminen maaliin (päiviä, viikkoja)
+  * sivuttainen tai syvyyssuuntainen
+    * oikeuksien laajentaminen tarvittaessa
+    * verkossa eteneminen tarvittaessa
+* Vaikuttaminen maaliin (lyhytkestoinen tai pitkäkestoinen)
+  * kohteena maalijärjestelmän komponentin tiedostot, prosessit tai tietoliikenne
+  * Vaikutuksen toteaminen
+* V1: Vetäytyminen
+  * Jälkien peittäminen ja mahdollisesti harhaanjohtaminen
+* V2: "Uinuminen"
+  * Persistenssin säilyttäminen
+  * Jatkotiedustelu
+* V3: Kohteen haltuunotto
+  * Kohteen koventaminen ja puolustajan ulossulkeminen
+* V4: Rintamavastuun vaihto
+   * Eli esimerkiksi haltuunotettu drone luovutetaan pilotille ohjattavaksi
+
 11.11.2021 tarkennettu eri menetelmiä jalansijan saamiseksi. Havainnot työelämän uhkatyöpajoista.
 
 16.5.2021 päivitetty HTB ideoilla sekä vaihtoehtoisella tavoitteella, jossa ei haluta pysyä salassa vaan pitää saavutettu palvelin. Lisäksi myös eteneminen "alaspäin" eli pakoon virtualisointiympäristöstä kohti alustaa. 
