@@ -1,9 +1,9 @@
 22.11.2021 päivitetty keskustelujen (HK) sekä [kyberkäsikirjan](https://www.doria.fi/handle/10024/173254) havaintojen perusteella. Malli soveltuu taktisenlle tasolle ja edellyttää suorituskyvyltä korkeaa maturiteettia.
-* Valmistautuminen
+* Valmistautuminen ja tiedustelu
   * Maalialueen tiedustelu mahdollisuuksien tunnistamikseksi
     * OSINT ja muu tiedustelu
   * Taktisen yksikön kiinnittäminen: tarvittava osaaminen ja välineistö, harjoittelu sekä testaaminen
-* Siirtyminen kohdealueelle
+* Ryhmittyminen, siirtyminen kohdealueelle
   * Tarvittavan infrastruktuurin käyttöönotto
     * kohdetta simuloiva testiympäristö
     * hyökkäyskoneet ja ohjelmistot
