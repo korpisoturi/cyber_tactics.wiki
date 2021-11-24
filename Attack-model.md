@@ -8,6 +8,7 @@
   * Maalialueen tiedustelu mahdollisuuksien tunnistamikseksi
     * OSINT ja muu tiedustelu
   * Taktisen yksikön kiinnittäminen: tarvittava osaaminen ja välineistö, harjoittelu sekä testaaminen
+  * Päätös toteutuksesta
 * Ryhmittyminen, siirtyminen kohdealueelle
   * Tarvittavan infrastruktuurin käyttöönotto
     * kohdetta simuloiva testiympäristö
