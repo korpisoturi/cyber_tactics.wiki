@@ -1,4 +1,7 @@
 22.11.2021 päivitetty keskustelujen (HK) sekä [kyberkäsikirjan](https://www.doria.fi/handle/10024/173254) havaintojen perusteella. Malli soveltuu taktisenlle tasolle ja edellyttää suorituskyvyltä korkeaa maturiteettia.
+
+Hyökkäyksessa kaksi kriittistä vaihetta (pullonkaulaa). 1 maalijärjestelmään kytkeytyminen ja 2 RCE.
+
 * Valmistautuminen ja tiedustelu
   * Maalialueen tiedustelu mahdollisuuksien tunnistamikseksi
     * OSINT ja muu tiedustelu
@@ -17,12 +20,14 @@
     * järjestelmän toiminnallisuuden ja heikkouksien hyväksikäyttö
 * Jalansijan varmistaminen maalisysteemissä
   * Persistenssi eli pysyvä komentokanava (jatkuva tai säännöllinen)
-* Eteneminen maaliin (päiviä, viikkoja)
+  * Reserviyhteys
+* Eteneminen maaliin
   * sivuttainen tai syvyyssuuntainen
     * oikeuksien laajentaminen tarvittaessa
     * verkossa eteneminen tarvittaessa
 * Vaikuttaminen maaliin (lyhytkestoinen tai pitkäkestoinen)
   * kohteena maalijärjestelmän komponentin tiedostot, prosessit tai tietoliikenne
+  * Luottamuksellisuus, eheys, saatavuus
   * Vaikutuksen toteaminen
 * V1: Vetäytyminen
   * Jälkien peittäminen ja mahdollisesti harhaanjohtaminen
