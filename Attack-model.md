@@ -1,8 +1,10 @@
 22.11.2021 päivitetty keskustelujen (HK) sekä [kyberkäsikirjan](https://www.doria.fi/handle/10024/173254) havaintojen perusteella. Malli soveltuu taktisenlle tasolle ja edellyttää suorituskyvyltä korkeaa maturiteettia.
 
-Hyökkäyksessa kaksi kriittistä vaihetta (pullonkaulaa). 1 maalijärjestelmään kytkeytyminen ja 2 RCE.
+- Hyökkäyksessa kaksi kriittistä vaihetta (pullonkaulaa). 1 maalijärjestelmään kytkeytyminen ja 2 RCE.
+
 
 * Valmistautuminen ja tiedustelu
+  * Olemassa olevan tiedustelutiedon analysointi, tehtävän erittely
   * Maalialueen tiedustelu mahdollisuuksien tunnistamikseksi
     * OSINT ja muu tiedustelu
   * Taktisen yksikön kiinnittäminen: tarvittava osaaminen ja välineistö, harjoittelu sekä testaaminen
