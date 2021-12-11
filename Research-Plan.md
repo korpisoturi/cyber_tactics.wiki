@@ -4,21 +4,21 @@ The objective of this research is simple - know your enemy. To be able to build,
 - attack
 - tactics
 
-Research is both theory creating and theory testing research. The research objective is to produce models about cyber attack with literature review, content analysis and analogy and then test and improve the models with cyber attack case studies.
+Research is both theory creating and theory testing research. The research objective is to produce models about cyber attack with literature review, content analysis, and analogy and then test and improve the models with cyber attack case studies and laboratory testing.
 
 # Schedule
 | Time | Tasks | Comment|
 |  :---:  | :---: | :---: |
-| Spring, 2021 | Studies, Research plan, CSOF 2.0 | - |
-| Autumn, 2021 | Studies, Memos, Attack 2.0 | - |
-| Spring, 2022 | Studies, Tactics 2.0 | - |
-| Autumn, 2022 | Studies, CASE 1 | - |
-| Spring, 2023 | CASE 2 & 3 | - |
-| Autumn, 2023 | Reporting, Defence | - |
+| December, 2021 | Research plan | - |
+| January, 2022 | Models Attack 2.0 | - |
+| February, 2022 | Models, Tactics 2.0, Unit 2.0 | - |
+| March, 2022 | Research, CASE 1 | Stuxnet |
+| April, 2022 | Research, CASE 2 | Industroyer |
+| May, 2022 | Research, Laboratory tests | - |
 
 # Research philosophy
 ## Philosophical approach
-It is hard to establish the philosophical approach of the study as it seems to have features from phenomenology and hermeneutics. It can be seen as phenomenology as the objective is to understand the cyber attack and to research it' characteristics and features. It can be seen as hermeneutics as there is some knowledge available about cyber attacks and the research questions are clear.
+It is hard to establish the philosophical approach of the research as it seems to have features from phenomenology and hermeneutics. It can be seen as phenomenology as the objective is to understand the cyber attack and to research it' characteristics and features. It can be seen as hermeneutics as there is some knowledge available about cyber attacks and the research questions are clear.
 
 ## Epistemology
 
@@ -36,6 +36,13 @@ Tactics is a multidimensional concept, which has different meanings depending on
 - Tactics is planning, preparing, executing and leading a battle. 
 - Tactics is optimal planning, adapting and usage of the given resources to achieve desired objectives in battle. Tactics requires knowledge about the means and skills to implement them in practice.
 
+The warfare level of the research is tactical. 
+
+In this research
+- tactical unit
+- attack phases of the tactical level
+- tactics, tactical means and tactical subobjectives
+
 Commonly used concept tactics, techniques and procedures (TTP) does not have a clear definition. 
 - Military use...
 - In Mittre Att&ck definition...
@@ -43,6 +50,8 @@ Commonly used concept tactics, techniques and procedures (TTP) does not have a c
 ### Cyber
 ## Exclusions
 Besides the interfaces to cyberspace, operations outside of the cyberspace is not examined. 
+CIA
+File, process and network packet.
 
 # Metodology
 Qualitative theory creating and theory testing.
@@ -66,6 +75,7 @@ Historical SOF documentation.
 IEEE cyber warfare articles for literature review. 
 
 Case studies
+AlienVault OTX
 Related IEEE articles
 Technical threat reports as data.
 
@@ -91,9 +101,9 @@ Tools
 
 # Phases
 ## Modeling concepts about 
-* Special Operation Forces (SOF)
-* Attack
-* Tactics
+* Unit, Special Operation Forces (SOF)
+* Attack, SOF
+* Tactics, common tactics
 * Cyber space
 The first task is to write short essays about each model with narrow literature review to get basic understanding about the research concepts. Then the initiative models were tested with three cyber attack case studies for evaluation and further development.  
 
