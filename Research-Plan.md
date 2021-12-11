@@ -1,8 +1,10 @@
 # Purpose
-The objective of this research is simple - know your enemy. To be able to build, maintain and train cyber defence, defender has to know cyber attacker's:
+The objective of this research is to get more information about military cyber attacks. To be able to build, maintain and train cyber defence, defender has to know cyber attacker's:
 - organization
 - attack
 - tactics
+
+* concentrates on military, not criminals
 
 Research is both theory creating and theory testing research. The research objective is to produce models about cyber attack with literature review, content analysis, and analogy and then test and improve the models with cyber attack case studies and laboratory testing.
 
@@ -18,7 +20,9 @@ Research is both theory creating and theory testing research. The research objec
 
 # Research philosophy
 ## Philosophical approach
-It is hard to establish the philosophical approach of the research as it seems to have features from phenomenology and hermeneutics. It can be seen as phenomenology as the objective is to understand the cyber attack and to research it' characteristics and features. It can be seen as hermeneutics as there is some knowledge available about cyber attacks and the research questions are clear.
+The purpose of the research is to describe and explain military cyber attacks. The idea is to separate features of the cyber attack from the chosen cases and create models about it.
+
+The philosophical approach of the research has features from phenomenology and hermeneutics. It can be seen as phenomenology as the objective is to understand the cyber attack and to research it's characteristics and features. Additionally, it can be seen as hermeneutics research, as there is some knowledge available about cyber attacks and the research questions are clear.
 
 ## Epistemology
 
@@ -41,17 +45,19 @@ The warfare level of the research is tactical.
 In this research
 - tactical unit
 - attack phases of the tactical level
-- tactics, tactical means and tactical subobjectives
+- tactics, tactical means and tactical sub objectives
 
-Commonly used concept tactics, techniques and procedures (TTP) does not have a clear definition. 
-- Military use...
-- In Mittre Att&ck definition...
 
 ### Cyber
-## Exclusions
-Besides the interfaces to cyberspace, operations outside of the cyberspace is not examined. 
+Environment
+
+Fire & maneuvre
+
 CIA
 File, process and network packet.
+
+## Exclusions
+Besides the interfaces to cyberspace, operations outside of the cyberspace is not examined. 
 
 # Metodology
 Qualitative theory creating and theory testing.
