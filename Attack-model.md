@@ -3,7 +3,7 @@
 - Hyökkäyksessa kaksi kriittistä vaihetta (pullonkaulaa). 1 maalijärjestelmään kytkeytyminen ja 2 RCE.
 
 
-* Valmistautuminen ja tiedustelu
+* Valmistautuminen ja tiedustelu - lähtökohtana on, että tehtävä on käsketty taktiselle yksikölle.
   * Olemassa olevan tiedustelutiedon analysointi, tehtävän erittely
   * Maalialueen tiedustelu mahdollisuuksien tunnistamikseksi
     * OSINT ja muu tiedustelu
