@@ -1,4 +1,4 @@
-22.11.2021 päivitetty keskustelujen (HK) sekä [kyberkäsikirjan](https://www.doria.fi/handle/10024/173254) havaintojen perusteella. Malli soveltuu taktisenlle tasolle ja edellyttää suorituskyvyltä korkeaa maturiteettia.
+22.11.2021 päivitetty keskustelujen (HK) sekä [kyberkäsikirjan](https://www.doria.fi/handle/10024/173254) havaintojen perusteella. Malli soveltuu taktisenlle tasolle ja edellyttää suorituskyvyltä korkeaa maturiteettia. Päivitetty 19.12.2021 PaHa's attack manualin havaintojen perusteella.
 
 - Hyökkäyksessa kaksi kriittistä vaihetta (pullonkaulaa). 1 maalijärjestelmään kytkeytyminen ja 2 RCE.
 
@@ -42,6 +42,9 @@
   * Kohteen koventaminen ja puolustajan ulossulkeminen
 * V4: Rintamavastuun vaihto
    * Eli esimerkiksi haltuunotettu drone luovutetaan pilotille ohjattavaksi
+* Raportointia
+  * Raportointi
+  * Kokemuksista oppiminen
 
 11.11.2021 tarkennettu eri menetelmiä jalansijan saamiseksi. Havainnot työelämän uhkatyöpajoista.
 
