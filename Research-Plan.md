@@ -80,10 +80,7 @@ Multiple sources were used to gain wide understanding about the concept. Finnish
 - online documents and news
 
 ### Data analysis
-At this phase data analysis was data-driven data-analysis. Elements of the models were identified and structured. At this point analogy between conventional warfare and cyber warfare was used.
-
-### SOF as a reference
-Data: Public special forces doctrines and manuals. Public information about special forces operations: Official documents and announcements, historic documents about operations as primary data sources and news as secondary data sources. 
+At this phase data analysis was data-driven data-analysis. Elements of the models were identified and structured. At this point analogy between conventional warfare and cyber warfare was used. Especially special operations forces were used for reference. The use SOF and analogy has been used in other studies (Paul, Porche III & Axelband, 2).
 
 Data-analysis produced thee models, which were used as data collection instruments and frameworks for the case studies.
 * Cyber attack Unit
@@ -91,22 +88,23 @@ Data-analysis produced thee models, which were used as data collection instrumen
 * Cyber tactics
 
 ## Testing and improving cyber models with case studies
-Unit of analysis, defining the case: size, timeline, objective
-Criteria for choosing the cases
-- validity, military, cyber, SOF objective
-- reliability, primary data available, non political motivation about the reporting
+The chosen unit of analysis is a suspected military cyber attack. Defining the case contains the: timeline, objective and the size of the attack.
 
-Case Studies about suspected cyber attacks to evaluate and develop models.
-* Define the case. Unit of analysis. 
-* Establish the criteria for choosing the cases. Has to be confirmed or suspected military attack. Sabotage is an example about military objectives. Case is an attack - not unit or series of campaigns. Case is non controlled event.  
-* Choose the cases from potential cases
-* Define data collection instruments. Define observation units like, organization feature, personnel feature, equipment, attack phase, situational awareness, command prosess, tactical mean, tactical subobjective.
-* Collect data from several sources. Alienvault, scientific research, news. Code the data with collection instruments. 
-* Analyse data with models. Inductive and abductive reasoning. 
-* Validate and develop abstract models. Give the answers to the research questions. Compare case observations. 
+Criteria for choosing the cases are descripted below.
+- validity criteria: suspected military unit, cyber attack, SOF objective like sabotage, not a series af campaigns
+- reliability criteria: primary data available, non political motivation about the reporting
 
-### Data collection and creation
-Data sources
+The cases were chosen from potential cyber attack cases. 
+
+The data collection instruments were defined in the literature review. Observation units were defined based on the models: organization feature, personnel feature, equipment, attack phase, situational awareness, command prosess, tactical mean, tactical subobjective.
+
+The data was collected from several sources. Alienvault, scientific research, news. Code the data with collection instruments. 
+
+The data was analysed with data with models. Generalizations of individual observations were made by inductive reasoning. Abductive reasoning sought to explain the reasons behind the measures observed.
+
+In the reporting phases, validated and developed abstract models were reported. The objective of the reporting was to give the answers to the research questions.
+
+### Data sources
 For the literature review: 
 Finnish tactics research and manuals. 
 Public English SOF manuals and research.  
@@ -114,7 +112,7 @@ Public and available US armed forces doctrines and Federation of American Scient
 Historical SOF documentation. 
 IEEE cyber warfare articles for literature review. 
 
-Case studies
+Case studies:
 AlienVault OTX
 Related IEEE articles
 Technical threat reports as data.
@@ -124,10 +122,11 @@ Technical threat reports as data.
 Answer to research questions contains three models.
 
 # Quality control
-Quality of data collection and data analysis
+Quality of data collection and data analysis.
 
 # Reporting and dissemination
-Reporting after each phase
+Reporting after each phase.
 
 # References
 Huttunen M. & Metteri J. 2008. Ajatuksia operaatiotaidon ja taktiikan laadullisesta tutkimuksesta. Taktiikan laitos, Julkaisusarja 2 Nro 1/2008. ISBN 978-951-25-1925-5.
+Paul C., Porche III I.R. & Axelband E. 2014. The Other Quiet Professionals - Lessons for Future Cyber Forces from the Evolution of Special Forces. Available: [https://www.rand.org/pubs/research_reports/RR780.html] Cited 28.12.2021
