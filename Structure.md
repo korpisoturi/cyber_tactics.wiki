@@ -1,42 +1,50 @@
 # 1 Introduction
-## Background of the study
-## Aim and scope
-## Previous research
+## 1.1 Background and importance of the study
+## 1.2 Aim and scope
+## 1.3 Previous research
 **Kill Chains**
+
 **Cases like Stuxnet, Industroyer**
-## Structure of the thesis
+## 1.4 Structure of the thesis
 
 # 2 Research methodology
-## Data collection
-## Data analysis 
-## Key findings
+## 2.1 Data collection
+## 2.2 Data analysis 
+## 2.3 Key findings
 
 # 3 Cyber warfare
-## Cyberspace
+## 3.1 Cyberspace
 ### Computer
 ### Network
 ### Interfaces to physical world
-## Information as a target
-## Fire, movement and defence 
+## 3.2 Information as a target
+### CIA
+### Targeting
+### Information in cyberspace
+**Files**
+**Process**
+**Network packet**
+
+## 3.3 Fire, movement and defence 
 
 # 4 Cyber attack unit
-## Use cases
-## Organization
-## Personnel
-## Equipment
+## 4.1 Use cases
+## 4.2 Organization
+## 4.3 Personnel
+## 4.4 Equipment
 
-# 5 Attack Model
-## Phases
-## Command
-## Situational awareness
+# 5 Cyber attack model
+## 5.1 Phases
+## 5.2 Command
+## 5.3 Situational awareness
 
-# 6 Tactical concepts
-## Tactical means
-## Tactical subobjectives
+# 6 Cyber tactics 
+## 6.1 Tactical means
+## 6.2 Tactical subobjectives
 
 # 7 Conclusions
 
 # 8 Discussion
-## Contributions
-## Limitations
-## Further Study
+## 8.1 Contributions
+## 8.2 Limitations
+## 8.3 Further Study
