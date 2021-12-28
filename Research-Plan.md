@@ -60,15 +60,20 @@ File, process and network packet.
 Besides the interfaces to cyberspace, operations outside of the cyberspace is not examined. 
 
 # Methodology
-Qualitative theory creating and theory testing.
+Used research methodology is qualitative theory creating and theory testing. In the first phase of the research the models of the cyber attack are created with literature review and in the second phase models are tested and improved with case studies. The data analysis starts with data-driven data-analysis and changes to theory-driven data-analysis.  
 
-## Used methods 
-Literature review and data analysis, coding to create initial models. Deep literature review about the topic is not possible as there is no public research about military cyber units.
+Literature review, data analysis and coding are used to create the initial models. Deep literature review about the topic is not possible as there is no public research about military cyber units. 
 
-Analogy between conventional warfare and cyber warfare.
+Analogy between conventional warfare and cyber warfare is used to support modeling. Especially special operation forces (SOF) are used as a reference unit. 
+**Analogy and SOF as a reference are used in previous studies. 
+
+Iterative approach
+Orientation and skills
+The first task is to write short essays about each model with narrow literature review to get basic understanding about the research concepts. Then the initiative models were tested with three cyber attack case studies for evaluation and further development.  
+
+The second task Detailed planning for data collection and analysis. Supported with hacking. Online memos are used to support content analysis, especially during data-driven analysis and orientation phasse.
 
 ## Literature review to create initial models
-
 Triangulation with sources:
 - manuals
 - research
@@ -76,22 +81,14 @@ Triangulation with sources:
 - news
 - documents
 
-### Methods
-### Data analysis
-Methods
-Content analysis and coding. Starts with data-driven data-analysis and changes to theory-driven data-analysis.
+## Data analysis
+Content analysis and coding. 
 
-Online memos are used to support content analysis, especially during data-driven analysis phase.
-
-## Phases
 ## Modeling concepts about 
-* Unit, Special Operation Forces (SOF)
-* Attack, SOF
-* Tactics, common tactics
-* Cyber space
-The first task is to write short essays about each model with narrow literature review to get basic understanding about the research concepts. Then the initiative models were tested with three cyber attack case studies for evaluation and further development.  
-
-The second task Detailed planning for data collection and analysis. 
+* Cyber attack Unit
+* Cyber attack
+* Cyber tactics
+* Cyber space is more deeply defined
 
 ### SOF
 Data: Public special forces doctrines and manuals. Public information about special forces operations: Official documents and announcements, historic documents about operations as primary data sources and news as secondary data sources. 
