@@ -79,7 +79,7 @@ Multiple sources were used to gain wide understanding about the concept. Finnish
 - research
 - online documents and news
 
-### Data analysis
+Data analysis
 At this phase data analysis was data-driven data-analysis. Elements of the models were identified and structured. At this point analogy between conventional warfare and cyber warfare was used. Especially special operations forces were used for reference. The use SOF and analogy has been used in other studies (Paul, Porche III & Axelband, 2).
 
 Data-analysis produced thee models, which were used as data collection instruments and frameworks for the case studies.
@@ -104,7 +104,7 @@ The data was analysed with data with models. Generalizations of individual obser
 
 In the reporting phases, validated and developed abstract models were reported. The objective of the reporting was to give the answers to the research questions.
 
-### Data sources
+## Data sources
 For the literature review: 
 Finnish tactics research and manuals. 
 Public English SOF manuals and research.  
