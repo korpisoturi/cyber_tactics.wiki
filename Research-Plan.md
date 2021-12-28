@@ -16,7 +16,9 @@ Research is both theory-creating and theory-testing research. The research objec
 | December, 2021 | Research plan | - |
 | January, 2022 | Models Attack 2.0 | - |
 | February, 2022 | Models, Tactics 2.0, Unit 2.0 | - |
+| February, 2022 | Essee tuotteistaminen | - |
 | March, 2022 | Research, CASE 1 | Stuxnet |
+| March, 2022 | STY25A Tieteenfilosofia, I osa (1 op) | Lisätiedot 4.3.2022, 18.3;8.4 |
 | April, 2022 | Research, CASE 2 | Industroyer |
 | May, 2022 | Research, Laboratory tests | - |
 
