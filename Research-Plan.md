@@ -67,7 +67,39 @@ Literature review and data analysis, coding to create initial models. Deep liter
 
 Analogy between conventional warfare and cyber warfare.
 
+## Literature review to create initial models
 
+Triangulation with sources:
+- manuals
+- research
+- books
+- news
+- documents
+
+### Methods
+### Data analysis
+Methods
+Content analysis and coding. Starts with data-driven data-analysis and changes to theory-driven data-analysis.
+
+Online memos are used to support content analysis, especially during data-driven analysis phase.
+
+## Phases
+## Modeling concepts about 
+* Unit, Special Operation Forces (SOF)
+* Attack, SOF
+* Tactics, common tactics
+* Cyber space
+The first task is to write short essays about each model with narrow literature review to get basic understanding about the research concepts. Then the initiative models were tested with three cyber attack case studies for evaluation and further development.  
+
+The second task Detailed planning for data collection and analysis. 
+
+### SOF
+Data: Public special forces doctrines and manuals. Public information about special forces operations: Official documents and announcements, historic documents about operations as primary data sources and news as secondary data sources. 
+
+## Embedding conventional models into cyber space
+* Unit
+* Attack
+* Tactics
 
 ## Testing and improving cyber models with case studies
 Unit of analysis, defining the case: size, timeline, objective
@@ -75,14 +107,11 @@ Criteria for choosing the cases
 - validity, military, cyber, SOF objective
 - reliability, primary data available, non political motivation about the reporting
 
-Unit of observation
-Comparison between the cases, remembering the special features of each case.
-
 Case Studies about suspected cyber attacks to evaluate and develop models.
-* Define the case
+* Define the case. Unit of analysis. 
 * Establish the criteria for choosing the cases. Has to be confirmed or suspected military attack. Sabotage is an example about military objectives. Case is an attack - not unit or series of campaigns. Case is non controlled event.  
 * Choose the cases from potential cases
-* Define data collection instruments. Define analysis units like, organization feature, personnel feature, equipment, attack phase, situational awareness, command prosess, tactical mean, tactical subobjective.
+* Define data collection instruments. Define observation units like, organization feature, personnel feature, equipment, attack phase, situational awareness, command prosess, tactical mean, tactical subobjective.
 * Collect data from several sources. Alienvault, scientific research, news. Code the data with collection instruments. 
 * Analyse data with models. Inductive and abductive reasoning. 
 * Validate and develop abstract models. Give the answers to the research questions. Compare case observations. 
@@ -100,44 +129,6 @@ Case studies
 AlienVault OTX
 Related IEEE articles
 Technical threat reports as data.
-
-Triangulation with sources:
-- manuals
-- research
-- books
-- news
-- documents
-
-On case studies, all available material. 
-
-Methods
-
-# Data analysis
-Methods
-Content analysis and coding. Starts with data-driven data-analysis and changes to theory-driven data-analysis.
-
-Online memos are used to support content analysis, especially during data-driven analysis phase.
-
-Analogy
-Tools
-
-# Phases
-## Modeling concepts about 
-* Unit, Special Operation Forces (SOF)
-* Attack, SOF
-* Tactics, common tactics
-* Cyber space
-The first task is to write short essays about each model with narrow literature review to get basic understanding about the research concepts. Then the initiative models were tested with three cyber attack case studies for evaluation and further development.  
-
-The second task Detailed planning for data collection and analysis. 
-
-### SOF
-Data: Public special forces doctrines and manuals. Public information about special forces operations: Official documents and announcements, historic documents about operations as primary data sources and news as secondary data sources. 
-
-## Embedding conventional models into cyber space
-* SOF
-* Attack
-* Tactics
 
 
 # Contribution
