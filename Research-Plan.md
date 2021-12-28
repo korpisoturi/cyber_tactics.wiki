@@ -129,4 +129,5 @@ Reporting after each phase.
 
 # References
 Huttunen M. & Metteri J. 2008. Ajatuksia operaatiotaidon ja taktiikan laadullisesta tutkimuksesta. Taktiikan laitos, Julkaisusarja 2 Nro 1/2008. ISBN 978-951-25-1925-5.
+
 Paul C., Porche III I.R. & Axelband E. 2014. The Other Quiet Professionals - Lessons for Future Cyber Forces from the Evolution of Special Forces. Available: [https://www.rand.org/pubs/research_reports/RR780.html] Cited 28.12.2021
