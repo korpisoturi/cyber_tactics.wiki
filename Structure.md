@@ -47,6 +47,6 @@
 # 7 Conclusions
 
 # 8 Discussion
-## 8.1 Contributions
-## 8.2 Limitations
+## 8.1 Methodology
+## 8.2 Reliability
 ## 8.3 Further Study
