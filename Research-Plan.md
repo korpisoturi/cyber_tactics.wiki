@@ -12,12 +12,12 @@ Research focuses on on military activity and does not look at the activities of 
 | Time | Tasks | Comment|
 |  :---:  | :---: | :---: |
 | December, 2021 | Research plan | - |
-| January, 2022 | Models Attack 2.0 | - |
-| February, 2022 | Models, Tactics 2.0, Unit 2.0 | - |
+| January, 2022 | Models Attack 2.0 | - 4 d |
+| February, 2022 | Models, Tactics 2.0, Unit 2.0 | 3 + 3 d |
 | February, 2022 | Essee tuotteistaminen | - |
-| March, 2022 | Research, CASE 1 | Stuxnet |
+| March, 2022 | Research, CASE 1 | Stuxnet 5 d |
 | March, 2022 | STY25A Tieteenfilosofia, I osa (1 op) | Lisätiedot 4.3.2022, 18.3;8.4 |
-| April, 2022 | Research, CASE 2 | Industroyer |
+| April, 2022 | Research, CASE 2 | Industroyer 5 d  |
 | May, 2022 | Reporting | - |
 
 # Framework
