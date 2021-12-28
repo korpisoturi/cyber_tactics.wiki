@@ -4,7 +4,7 @@ The objective of this research is to get more information about military cyber a
 - attack
 - tactics
 
-* concentrates on military, not criminals
+* concentrates on military cyber attacks, not criminals, hackers etc.
 
 Research is both theory creating and theory testing research. The research objective is to produce models about cyber attack with literature review, content analysis, and analogy and then test and improve the models with cyber attack case studies and laboratory testing.
 
@@ -20,14 +20,14 @@ Research is both theory creating and theory testing research. The research objec
 
 # Research philosophy
 ## Philosophical approach
-The purpose of the research is to describe and explain military cyber attacks. The idea is to separate features of the cyber attack from the chosen cases and create models about it.
+The purpose of the research is to describe and explain military cyber attacks. The idea is to identify the features of the cyber attack from the chosen cases and create theoretical models to describe the phenomena.
 
 The philosophical approach of the research has features from phenomenology and hermeneutics. It can be seen as phenomenology as the objective is to understand the cyber attack and to research it's characteristics and features. Additionally, it can be seen as hermeneutics research, as there is some knowledge available about cyber attacks and the research questions are clear.
 
 ## Epistemology
 
 ## Ontology
-Cyber tactics are research with technical cyber attack reviews. The tactics are manifested in technical implementations.
+Cyber tactics are researched with technical cyber attack reviews. The tactics are manifested in technical implementations.
 
 # Framework
 ## Research questions
@@ -40,18 +40,18 @@ Tactics is a multidimensional concept, which has different meanings depending on
 - Tactics is planning, preparing, executing and leading a battle. 
 - Tactics is optimal planning, adapting and usage of the given resources to achieve desired objectives in battle. Tactics requires knowledge about the means and skills to implement them in practice.
 
-The warfare level of the research is tactical. 
+The warfare level of the research is tactical. But what is the tactical level of the warfare is not clearly defined. In this research it is seen the lowest level of the warfare, where tactical means are implemented in the battle.
 
-In this research
+In this research tactics are examined with three models:
 - tactical unit
 - attack phases of the tactical level
-- tactics, tactical means and tactical sub objectives
+- tactics, tactical means and tactical subobjectives
 
 
 ### Cyber
-Environment
+Environment, cyberspace, interfaces
 
-Fire & maneuvre
+Fire, movement and defence
 
 CIA
 File, process and network packet.
@@ -59,7 +59,7 @@ File, process and network packet.
 ## Exclusions
 Besides the interfaces to cyberspace, operations outside of the cyberspace is not examined. 
 
-# Metodology
+# Methodology
 Qualitative theory creating and theory testing.
 
 ## Used methods 
@@ -67,9 +67,25 @@ Literature review and data analysis, coding to create initial models. Deep liter
 
 Analogy between conventional warfare and cyber warfare.
 
-Case Studies about suspected cyber attacks to evaluate and develop models.
 
-Inductive and abductive reasoning. 
+
+## Testing and improving cyber models with case studies
+Unit of analysis, defining the case: size, timeline, objective
+Criteria for choosing the cases
+- validity, military, cyber, SOF objective
+- reliability, primary data available, non political motivation about the reporting
+
+Unit of observation
+Comparison between the cases, remembering the special features of each case.
+
+Case Studies about suspected cyber attacks to evaluate and develop models.
+* Define the case
+* Establish the criteria for choosing the cases. Has to be confirmed or suspected military attack. Sabotage is an example about military objectives. Case is an attack - not unit or series of campaigns. Case is non controlled event.  
+* Choose the cases from potential cases
+* Define data collection instruments. Define analysis units like, organization feature, personnel feature, equipment, attack phase, situational awareness, command prosess, tactical mean, tactical subobjective.
+* Collect data from several sources. Alienvault, scientific research, news. Code the data with collection instruments. 
+* Analyse data with models. Inductive and abductive reasoning. 
+* Validate and develop abstract models. Give the answers to the research questions. Compare case observations. 
 
 # Data collection and creation
 Data sources
@@ -123,17 +139,6 @@ Data: Public special forces doctrines and manuals. Public information about spec
 * Attack
 * Tactics
 
-## Testing and improving cyber models with case studies
-Unit of analysis, defining the case: size, timeline, objective
-Criteria for choosing the cases
-- validity, military, cyber, SOF objective
-- reliability, primary data available, non political motivation about the reporting
-
-Unit of observation
-Comparison between the cases, remembering the special features of each case.
-
-## Reporting the main result
-Book
 
 # Contribution
 Answer to research questions contains three models.
