@@ -1,6 +1,7 @@
 # 1 Introduction
 ## 1.1 Background and importance of the study
 ## 1.2 Aim and scope
+**Tactical level**
 ## 1.3 Previous research
 **Kill Chains**
 
@@ -8,9 +9,10 @@
 ## 1.4 Structure of the thesis
 
 # 2 Research methodology
-## 2.1 Data collection
-## 2.2 Data analysis 
-## 2.3 Key findings
+## 2.1 Methodology
+## 2.2 Data collection
+## 2.3 Data analysis 
+## 2.4 Key findings
 
 # 3 Cyber warfare
 ## 3.1 Cyberspace
@@ -24,8 +26,8 @@
 **Files**
 **Process**
 **Network packet**
-
 ## 3.3 Fire, movement and defence 
+## 3.4 Tactical level
 
 # 4 Cyber attack unit
 ## 4.1 Use cases
