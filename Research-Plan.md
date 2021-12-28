@@ -18,7 +18,7 @@ Research focuses on on military activity and does not look at the activities of 
 | March, 2022 | Research, CASE 1 | Stuxnet |
 | March, 2022 | STY25A Tieteenfilosofia, I osa (1 op) | Lisätiedot 4.3.2022, 18.3;8.4 |
 | April, 2022 | Research, CASE 2 | Industroyer |
-| May, 2022 | Research, Laboratory tests | - |
+| May, 2022 | Reporting | - |
 
 # Framework
 The philosophical approach of the research has features from phenomenology and hermeneutics. It can be seen as phenomenology as the objective is to understand the cyber attack and to research it's characteristics and features. Additionally, it can be seen as hermeneutics research, as there is some knowledge available about cyber attacks and the research questions are clear.
