@@ -3,8 +3,8 @@
 ## 1.2 Aim and scope
 **Tactical level**
 ## 1.3 Previous research
+**Tactics**
 **Kill Chains**
-
 **Cases like Stuxnet, Industroyer**
 ## 1.4 Structure of the thesis
 
@@ -14,7 +14,7 @@
 ## 2.3 Testing the theory
 ## 2.4 Key findings
 
-# 3 Cyber warfare
+# 3 Tactical cyber warfare
 ## 3.1 Cyberspace
 ### Computer
 ### Network
@@ -45,8 +45,11 @@
 ## 6.2 Tactical subobjectives
 
 # 7 Conclusions
+**Tactical level**
+**Tactics in cyber warfare
 
 # 8 Discussion
 ## 8.1 Methodology
+**Analogy**
 ## 8.2 Reliability
 ## 8.3 Further Study
