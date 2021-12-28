@@ -74,30 +74,21 @@ The second round of iteration included an in-depth orientation to the subject of
 In the third round of iteration, a more detailed data collection and analysis plan was made. Models based on a literature review were turned into analysis tools for case studies.
 
 ## Literature review to create initial models 
-Multiple sources were used to gain wide understanding about the concept. 
+Multiple sources were used to gain wide understanding about the concept. Finnish and English public documents were used as source material.:
 - manuals
 - research
-- books
-- news
-- documents
+- online documents and news
 
 ### Data analysis
-Content analysis and coding. Analogy 
-
-### Modeling concepts to produce data collection instruments
-* Cyber attack Unit
-* Cyber attack
-* Cyber tactics
-
-Additionally Cyberspace is more deeply defined
+At this phase data analysis was data-driven data-analysis. Elements of the models were identified and structured. At this point analogy between conventional warfare and cyber warfare was used.
 
 ### SOF as a reference
 Data: Public special forces doctrines and manuals. Public information about special forces operations: Official documents and announcements, historic documents about operations as primary data sources and news as secondary data sources. 
 
-Embedding conventional models into cyber space
-* Unit
-* Attack
-* Tactics
+Data-analysis produced thee models, which were used as data collection instruments and frameworks for the case studies.
+* Cyber attack Unit
+* Cyber attack
+* Cyber tactics
 
 ## Testing and improving cyber models with case studies
 Unit of analysis, defining the case: size, timeline, objective
