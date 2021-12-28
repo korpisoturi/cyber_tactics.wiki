@@ -10,8 +10,8 @@
 
 # 2 Research methodology
 ## 2.1 Methodology
-## 2.2 Data collection
-## 2.3 Data analysis 
+## 2.2 Creating the theory
+## 2.3 Testing the theory
 ## 2.4 Key findings
 
 # 3 Cyber warfare
