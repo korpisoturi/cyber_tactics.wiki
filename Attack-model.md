@@ -1,3 +1,5 @@
+3.11.2023 päivitetty erik23 kokemusten perusteella
+* Malliin on lisättävä toiminnot ja prosessit: tilannekuva, maalittaminen, suunnittelu, käskeminen
 22.11.2021 päivitetty keskustelujen (HK) sekä [kyberkäsikirjan](https://www.doria.fi/handle/10024/173254) havaintojen perusteella. Malli soveltuu taktisenlle tasolle ja edellyttää suorituskyvyltä korkeaa maturiteettia. Päivitetty 19.12.2021 PaHa's attack manualin havaintojen perusteella.
 
 - Hyökkäyksessa kaksi kriittistä vaihetta (pullonkaulaa). 1 maalijärjestelmään kytkeytyminen ja 2 RCE.
